@@ -52,17 +52,17 @@ struct QuizView: View {
                     }
                 }
                 .frame(maxWidth: .infinity)
-                .padding(.vertical, 40)
+                .padding(.vertical, 32)
                 .cardStyle()
                 .padding(.horizontal, 36)
             }
 
             Spacer()
 
-            // 四选项 2×2
+            // 六选项 2×3
             if let q = vm.current {
-                LazyVGrid(columns: [GridItem(.flexible(), spacing: 16),
-                                    GridItem(.flexible(), spacing: 16)], spacing: 16) {
+                LazyVGrid(columns: [GridItem(.flexible(), spacing: 14),
+                                    GridItem(.flexible(), spacing: 14)], spacing: 14) {
                     ForEach(Array(q.options.enumerated()), id: \.offset) { idx, opt in
                         optionButton(idx: idx, text: opt)
                     }
@@ -92,6 +92,19 @@ struct QuizView: View {
         .background(Theme.bg.ignoresSafeArea())
         .onChange(of: vm.finished) { _, finished in
             if finished { onFinished() }
+        }
+        .task {
+            // 调试/演示：--demo-answer 自动选正确项，--demo-wrong 自动选一个错误项（用于截图验证作答态）
+            let args = ProcessInfo.processInfo.arguments
+            guard !vm.isAnswered, let q = vm.current else { return }
+            if args.contains("--demo-answer") {
+                try? await Task.sleep(nanoseconds: 400_000_000)
+                await MainActor.run { vm.answer(q.correctIndex) }
+            } else if args.contains("--demo-wrong") {
+                try? await Task.sleep(nanoseconds: 400_000_000)
+                let pick = q.options.indices.first(where: { $0 != q.correctIndex }) ?? 0
+                await MainActor.run { vm.answer(pick) }
+            }
         }
     }
 

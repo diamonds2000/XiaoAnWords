@@ -23,7 +23,7 @@ enum Theme {
 
     static let cardCorner: CGFloat = 24
     static let optionCorner: CGFloat = 18
-    static let optionHeight: CGFloat = 84
+    static let optionHeight: CGFloat = 78
 }
 
 // 卡片样式

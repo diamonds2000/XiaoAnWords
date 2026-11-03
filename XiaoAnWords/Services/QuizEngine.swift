@@ -4,7 +4,7 @@ import Foundation
 struct QuizQuestion: Identifiable {
     let id = UUID()
     let word: Word
-    let options: [String]   // 4 个中文释义
+    let options: [String]   // 6 个中文释义（1 正确 + 5 干扰）
     let correctIndex: Int
 }
 
@@ -17,6 +17,11 @@ struct WrongRecord: Identifiable {
 
 /// 出题引擎：错词加权抽取 + 同主题干扰项（语义去重）
 enum QuizEngine {
+
+    /// 每题选项总数（1 个正确 + 其余为干扰项）
+    static let optionCount = 6
+    /// 需要凑出的干扰项数量
+    private static let distractorCount = optionCount - 1
 
     /// 生成本轮题目
     /// - Parameters:
@@ -121,11 +126,11 @@ enum QuizEngine {
             .filter { $0.theme != word.theme && $0.level != word.level && $0.level != 0 }
             .shuffled()
 
-        for w in sameTheme + sameLevel + rest where distractors.count < 3 { take(w) }
+        for w in sameTheme + sameLevel + rest where distractors.count < distractorCount { take(w) }
 
-        // 兜底：极少数情况下仍不足 3（如词库极小），放宽同义组限制、仅保证释义不重复
-        if distractors.count < 3 {
-            for w in all.shuffled() where distractors.count < 3 {
+        // 兜底：极少数情况下仍不足（如小主题词数不够），放宽同义组限制、仅保证释义不重复
+        if distractors.count < distractorCount {
+            for w in all.shuffled() where distractors.count < distractorCount {
                 guard w.id != word.id,
                       !distractors.contains(where: { $0.id == w.id }),
                       !usedZh.contains(w.zh) else { continue }
