@@ -2854,5 +2854,205 @@
     "grade": "4B",
     "theme": "地理",
     "syn": null
+  },
+  {
+    "id": "borrow",
+    "en": "borrow",
+    "zh": "借",
+    "grade": "4A",
+    "theme": "动作表达",
+    "syn": null
+  },
+  {
+    "id": "hundred",
+    "en": "hundred",
+    "zh": "百",
+    "grade": "4A",
+    "theme": "数字",
+    "syn": null
+  },
+  {
+    "id": "through",
+    "en": "through",
+    "zh": "穿过",
+    "grade": "4A",
+    "theme": "常用副词",
+    "syn": null
+  },
+  {
+    "id": "full",
+    "en": "full",
+    "zh": "满的",
+    "grade": "4A",
+    "theme": "形容情感",
+    "syn": null
+  },
+  {
+    "id": "find",
+    "en": "find",
+    "zh": "找到",
+    "grade": "4A",
+    "theme": "动作表达",
+    "syn": null
+  },
+  {
+    "id": "while",
+    "en": "while",
+    "zh": "当…时",
+    "grade": "4A",
+    "theme": "常用副词",
+    "syn": null
+  },
+  {
+    "id": "bring",
+    "en": "bring",
+    "zh": "带来",
+    "grade": "4A",
+    "theme": "动作表达",
+    "syn": null
+  },
+  {
+    "id": "buy",
+    "en": "buy",
+    "zh": "买",
+    "grade": "4A",
+    "theme": "动作表达",
+    "syn": null
+  },
+  {
+    "id": "empty",
+    "en": "empty",
+    "zh": "空的",
+    "grade": "4A",
+    "theme": "形容情感",
+    "syn": null
+  },
+  {
+    "id": "space",
+    "en": "space",
+    "zh": "空间",
+    "grade": "4A",
+    "theme": "物品场所",
+    "syn": null
+  },
+  {
+    "id": "shelf",
+    "en": "shelf",
+    "zh": "书架",
+    "grade": "4A",
+    "theme": "物品场所",
+    "syn": null
+  },
+  {
+    "id": "something",
+    "en": "something",
+    "zh": "某物",
+    "grade": "4A",
+    "theme": "代词冠词",
+    "syn": "something_anything"
+  },
+  {
+    "id": "anything",
+    "en": "anything",
+    "zh": "任何东西",
+    "grade": "4A",
+    "theme": "代词冠词",
+    "syn": "something_anything"
+  },
+  {
+    "id": "sometimes",
+    "en": "sometimes",
+    "zh": "有时",
+    "grade": "4A",
+    "theme": "常用副词",
+    "syn": null
+  },
+  {
+    "id": "own",
+    "en": "own",
+    "zh": "自己的",
+    "grade": "4A",
+    "theme": "形容情感",
+    "syn": null
+  },
+  {
+    "id": "way",
+    "en": "way",
+    "zh": "路",
+    "grade": "4A",
+    "theme": "物品场所",
+    "syn": null
+  },
+  {
+    "id": "bridge",
+    "en": "bridge",
+    "zh": "桥",
+    "grade": "4A",
+    "theme": "物品场所",
+    "syn": null
+  },
+  {
+    "id": "museum",
+    "en": "museum",
+    "zh": "博物馆",
+    "grade": "4A",
+    "theme": "物品场所",
+    "syn": null
+  },
+  {
+    "id": "cinema",
+    "en": "cinema",
+    "zh": "电影院",
+    "grade": "4A",
+    "theme": "物品场所",
+    "syn": null
+  },
+  {
+    "id": "neighbour",
+    "en": "neighbour",
+    "zh": "邻居",
+    "grade": "4A",
+    "theme": "人物",
+    "syn": null
+  },
+  {
+    "id": "around",
+    "en": "around",
+    "zh": "周围",
+    "grade": "4A",
+    "theme": "常用副词",
+    "syn": null
+  },
+  {
+    "id": "battery",
+    "en": "battery",
+    "zh": "电池",
+    "grade": "4A",
+    "theme": "物品场所",
+    "syn": null
+  },
+  {
+    "id": "trip",
+    "en": "trip",
+    "zh": "旅行",
+    "grade": "4A",
+    "theme": "活动事件",
+    "syn": null
+  },
+  {
+    "id": "visit",
+    "en": "visit",
+    "zh": "参观",
+    "grade": "4A",
+    "theme": "动作表达",
+    "syn": null
+  },
+  {
+    "id": "amazing",
+    "en": "amazing",
+    "zh": "令人惊奇的",
+    "grade": "4A",
+    "theme": "形容情感",
+    "syn": null
   }
 ]
