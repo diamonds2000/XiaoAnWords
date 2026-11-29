@@ -5,7 +5,12 @@
     "zh": "书",
     "grade": "1A",
     "theme": "文具",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "书",
+      "书本",
+      "书籍"
+    ]
   },
   {
     "id": "pen",
@@ -13,7 +18,11 @@
     "zh": "钢笔",
     "grade": "1A",
     "theme": "文具",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "钢笔",
+      "笔"
+    ]
   },
   {
     "id": "pencil",
@@ -21,7 +30,10 @@
     "zh": "铅笔",
     "grade": "1A",
     "theme": "文具",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "铅笔"
+    ]
   },
   {
     "id": "ruler",
@@ -29,7 +41,12 @@
     "zh": "尺子",
     "grade": "1A",
     "theme": "文具",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "尺子",
+      "直尺",
+      "尺"
+    ]
   },
   {
     "id": "rubber",
@@ -37,7 +54,12 @@
     "zh": "橡皮",
     "grade": "1A",
     "theme": "文具",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "橡皮",
+      "橡皮擦",
+      "擦皮"
+    ]
   },
   {
     "id": "bag",
@@ -45,7 +67,11 @@
     "zh": "书包",
     "grade": "1A",
     "theme": "文具",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "书包",
+      "包"
+    ]
   },
   {
     "id": "pencil_case",
@@ -53,7 +79,11 @@
     "zh": "文具盒",
     "grade": "1A",
     "theme": "文具",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "文具盒",
+      "铅笔盒"
+    ]
   },
   {
     "id": "desk",
@@ -61,7 +91,12 @@
     "zh": "书桌",
     "grade": "1A",
     "theme": "文具",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "书桌",
+      "课桌",
+      "桌子"
+    ]
   },
   {
     "id": "one",
@@ -69,7 +104,11 @@
     "zh": "一",
     "grade": "1A",
     "theme": "数字",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "一",
+      "壹"
+    ]
   },
   {
     "id": "two",
@@ -77,7 +116,12 @@
     "zh": "二",
     "grade": "1A",
     "theme": "数字",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "二",
+      "两",
+      "贰"
+    ]
   },
   {
     "id": "three",
@@ -85,7 +129,11 @@
     "zh": "三",
     "grade": "1A",
     "theme": "数字",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "三",
+      "叁"
+    ]
   },
   {
     "id": "four",
@@ -93,7 +141,11 @@
     "zh": "四",
     "grade": "1A",
     "theme": "数字",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "四",
+      "肆"
+    ]
   },
   {
     "id": "five",
@@ -101,7 +153,10 @@
     "zh": "五",
     "grade": "1A",
     "theme": "数字",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "五"
+    ]
   },
   {
     "id": "six",
@@ -109,7 +164,10 @@
     "zh": "六",
     "grade": "1A",
     "theme": "数字",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "六"
+    ]
   },
   {
     "id": "seven",
@@ -117,7 +175,10 @@
     "zh": "七",
     "grade": "1A",
     "theme": "数字",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "七"
+    ]
   },
   {
     "id": "eight",
@@ -125,7 +186,10 @@
     "zh": "八",
     "grade": "1A",
     "theme": "数字",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "八"
+    ]
   },
   {
     "id": "nine",
@@ -133,7 +197,10 @@
     "zh": "九",
     "grade": "1A",
     "theme": "数字",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "九"
+    ]
   },
   {
     "id": "ten",
@@ -141,7 +208,10 @@
     "zh": "十",
     "grade": "1A",
     "theme": "数字",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "十"
+    ]
   },
   {
     "id": "read",
@@ -149,7 +219,12 @@
     "zh": "读",
     "grade": "1A",
     "theme": "动作",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "读",
+      "阅读",
+      "念"
+    ]
   },
   {
     "id": "write",
@@ -157,7 +232,11 @@
     "zh": "写",
     "grade": "1A",
     "theme": "动作",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "写",
+      "书写"
+    ]
   },
   {
     "id": "draw",
@@ -165,7 +244,12 @@
     "zh": "画",
     "grade": "1A",
     "theme": "动作",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "画",
+      "画画",
+      "绘画"
+    ]
   },
   {
     "id": "sing",
@@ -173,7 +257,11 @@
     "zh": "唱",
     "grade": "1A",
     "theme": "动作",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "唱",
+      "唱歌"
+    ]
   },
   {
     "id": "dance",
@@ -181,7 +269,11 @@
     "zh": "跳舞",
     "grade": "1A",
     "theme": "动作",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "跳舞",
+      "舞蹈"
+    ]
   },
   {
     "id": "jump",
@@ -189,7 +281,12 @@
     "zh": "跳",
     "grade": "1A",
     "theme": "动作",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "跳",
+      "跳跃",
+      "蹦"
+    ]
   },
   {
     "id": "clean",
@@ -197,7 +294,13 @@
     "zh": "打扫",
     "grade": "1A",
     "theme": "动作",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "打扫",
+      "清洁",
+      "清理",
+      "弄干净"
+    ]
   },
   {
     "id": "face",
@@ -205,7 +308,13 @@
     "zh": "脸",
     "grade": "1A",
     "theme": "身体",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "脸",
+      "面孔",
+      "脸庞",
+      "脸蛋"
+    ]
   },
   {
     "id": "eye",
@@ -213,7 +322,12 @@
     "zh": "眼睛",
     "grade": "1A",
     "theme": "身体",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "眼睛",
+      "眼",
+      "双眼"
+    ]
   },
   {
     "id": "ear",
@@ -221,7 +335,11 @@
     "zh": "耳朵",
     "grade": "1A",
     "theme": "身体",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "耳朵",
+      "耳"
+    ]
   },
   {
     "id": "nose",
@@ -229,7 +347,11 @@
     "zh": "鼻子",
     "grade": "1A",
     "theme": "身体",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "鼻子",
+      "鼻"
+    ]
   },
   {
     "id": "mouth",
@@ -237,7 +359,12 @@
     "zh": "嘴",
     "grade": "1A",
     "theme": "身体",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "嘴",
+      "嘴巴",
+      "口"
+    ]
   },
   {
     "id": "hair",
@@ -245,7 +372,11 @@
     "zh": "头发",
     "grade": "1A",
     "theme": "身体",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "头发",
+      "发"
+    ]
   },
   {
     "id": "i",
@@ -253,7 +384,10 @@
     "zh": "我",
     "grade": "1A",
     "theme": "家庭",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "我"
+    ]
   },
   {
     "id": "my",
@@ -261,7 +395,10 @@
     "zh": "我的",
     "grade": "1A",
     "theme": "家庭",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "我的"
+    ]
   },
   {
     "id": "you",
@@ -269,7 +406,11 @@
     "zh": "你",
     "grade": "1A",
     "theme": "家庭",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "你",
+      "您"
+    ]
   },
   {
     "id": "mum",
@@ -277,7 +418,12 @@
     "zh": "妈妈",
     "grade": "1A",
     "theme": "家庭",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "妈妈",
+      "妈",
+      "母亲"
+    ]
   },
   {
     "id": "dad",
@@ -285,7 +431,12 @@
     "zh": "爸爸",
     "grade": "1A",
     "theme": "家庭",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "爸爸",
+      "爸",
+      "父亲"
+    ]
   },
   {
     "id": "family",
@@ -293,7 +444,12 @@
     "zh": "家庭",
     "grade": "1A",
     "theme": "家庭",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "家庭",
+      "家",
+      "家人"
+    ]
   },
   {
     "id": "grandma",
@@ -301,7 +457,13 @@
     "zh": "奶奶",
     "grade": "1A",
     "theme": "家庭",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "奶奶",
+      "祖母",
+      "外婆",
+      "姥姥"
+    ]
   },
   {
     "id": "grandpa",
@@ -309,7 +471,13 @@
     "zh": "爷爷",
     "grade": "1A",
     "theme": "家庭",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "爷爷",
+      "祖父",
+      "外公",
+      "姥爷"
+    ]
   },
   {
     "id": "red",
@@ -317,7 +485,11 @@
     "zh": "红色",
     "grade": "1A",
     "theme": "颜色",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "红色",
+      "红"
+    ]
   },
   {
     "id": "yellow",
@@ -325,7 +497,11 @@
     "zh": "黄色",
     "grade": "1A",
     "theme": "颜色",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "黄色",
+      "黄"
+    ]
   },
   {
     "id": "blue",
@@ -333,7 +509,11 @@
     "zh": "蓝色",
     "grade": "1A",
     "theme": "颜色",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "蓝色",
+      "蓝"
+    ]
   },
   {
     "id": "green",
@@ -341,7 +521,11 @@
     "zh": "绿色",
     "grade": "1A",
     "theme": "颜色",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "绿色",
+      "绿"
+    ]
   },
   {
     "id": "hello",
@@ -349,7 +533,12 @@
     "zh": "你好",
     "grade": "1A",
     "theme": "问候",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "你好",
+      "您好",
+      "哈喽"
+    ]
   },
   {
     "id": "hi",
@@ -357,7 +546,12 @@
     "zh": "嗨",
     "grade": "1A",
     "theme": "问候",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "嗨",
+      "你好",
+      "哈喽"
+    ]
   },
   {
     "id": "goodbye",
@@ -365,7 +559,11 @@
     "zh": "再见",
     "grade": "1A",
     "theme": "问候",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "再见",
+      "拜拜"
+    ]
   },
   {
     "id": "thank_you",
@@ -373,7 +571,12 @@
     "zh": "谢谢",
     "grade": "1A",
     "theme": "问候",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "谢谢",
+      "谢谢你",
+      "多谢"
+    ]
   },
   {
     "id": "please",
@@ -381,7 +584,10 @@
     "zh": "请",
     "grade": "1A",
     "theme": "问候",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "请"
+    ]
   },
   {
     "id": "apple",
@@ -389,7 +595,10 @@
     "zh": "苹果",
     "grade": "1B",
     "theme": "水果",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "苹果"
+    ]
   },
   {
     "id": "orange",
@@ -397,7 +606,12 @@
     "zh": "橙子",
     "grade": "1B",
     "theme": "水果",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "橙子",
+      "橘子",
+      "橙"
+    ]
   },
   {
     "id": "peach",
@@ -405,7 +619,11 @@
     "zh": "桃子",
     "grade": "1B",
     "theme": "水果",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "桃子",
+      "桃"
+    ]
   },
   {
     "id": "pear",
@@ -413,7 +631,11 @@
     "zh": "梨",
     "grade": "1B",
     "theme": "水果",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "梨",
+      "梨子"
+    ]
   },
   {
     "id": "lemon",
@@ -421,7 +643,10 @@
     "zh": "柠檬",
     "grade": "1B",
     "theme": "水果",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "柠檬"
+    ]
   },
   {
     "id": "rice",
@@ -429,7 +654,12 @@
     "zh": "米饭",
     "grade": "1B",
     "theme": "食物饮料",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "米饭",
+      "饭",
+      "大米饭"
+    ]
   },
   {
     "id": "egg",
@@ -437,7 +667,12 @@
     "zh": "鸡蛋",
     "grade": "1B",
     "theme": "食物饮料",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "鸡蛋",
+      "蛋",
+      "鸡子"
+    ]
   },
   {
     "id": "noodles",
@@ -445,7 +680,12 @@
     "zh": "面条",
     "grade": "1B",
     "theme": "食物饮料",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "面条",
+      "面",
+      "挂面"
+    ]
   },
   {
     "id": "soup",
@@ -453,7 +693,11 @@
     "zh": "汤",
     "grade": "1B",
     "theme": "食物饮料",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "汤",
+      "汤水"
+    ]
   },
   {
     "id": "milk",
@@ -461,7 +705,11 @@
     "zh": "牛奶",
     "grade": "1B",
     "theme": "食物饮料",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "牛奶",
+      "奶"
+    ]
   },
   {
     "id": "water",
@@ -469,7 +717,10 @@
     "zh": "水",
     "grade": "1B",
     "theme": "食物饮料",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "水"
+    ]
   },
   {
     "id": "juice",
@@ -477,7 +728,11 @@
     "zh": "果汁",
     "grade": "1B",
     "theme": "食物饮料",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "果汁",
+      "汁"
+    ]
   },
   {
     "id": "cola",
@@ -485,7 +740,11 @@
     "zh": "可乐",
     "grade": "1B",
     "theme": "食物饮料",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "可乐",
+      "汽水"
+    ]
   },
   {
     "id": "biscuit",
@@ -493,7 +752,11 @@
     "zh": "饼干",
     "grade": "1B",
     "theme": "食物饮料",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "饼干",
+      "饼"
+    ]
   },
   {
     "id": "jelly",
@@ -501,7 +764,10 @@
     "zh": "果冻",
     "grade": "1B",
     "theme": "食物饮料",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "果冻"
+    ]
   },
   {
     "id": "sweet",
@@ -509,7 +775,11 @@
     "zh": "糖果",
     "grade": "1B",
     "theme": "食物饮料",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "糖果",
+      "糖"
+    ]
   },
   {
     "id": "ice_cream",
@@ -517,7 +787,12 @@
     "zh": "冰淇淋",
     "grade": "1B",
     "theme": "食物饮料",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "冰淇淋",
+      "冰激凌",
+      "雪糕"
+    ]
   },
   {
     "id": "cat",
@@ -525,7 +800,11 @@
     "zh": "猫",
     "grade": "1B",
     "theme": "动物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "猫",
+      "猫咪"
+    ]
   },
   {
     "id": "dog",
@@ -533,7 +812,11 @@
     "zh": "狗",
     "grade": "1B",
     "theme": "动物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "狗",
+      "狗狗"
+    ]
   },
   {
     "id": "chick",
@@ -541,7 +824,11 @@
     "zh": "小鸡",
     "grade": "1B",
     "theme": "动物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "小鸡",
+      "雏鸡"
+    ]
   },
   {
     "id": "duck",
@@ -549,7 +836,11 @@
     "zh": "鸭子",
     "grade": "1B",
     "theme": "动物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "鸭子",
+      "鸭"
+    ]
   },
   {
     "id": "pig",
@@ -557,7 +848,11 @@
     "zh": "猪",
     "grade": "1B",
     "theme": "动物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "猪",
+      "猪猪"
+    ]
   },
   {
     "id": "sheep",
@@ -565,7 +860,11 @@
     "zh": "羊",
     "grade": "1B",
     "theme": "动物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "羊",
+      "绵羊"
+    ]
   },
   {
     "id": "rabbit",
@@ -573,7 +872,11 @@
     "zh": "兔子",
     "grade": "1B",
     "theme": "动物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "兔子",
+      "兔"
+    ]
   },
   {
     "id": "frog",
@@ -581,7 +884,11 @@
     "zh": "青蛙",
     "grade": "1B",
     "theme": "动物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "青蛙",
+      "蛙"
+    ]
   },
   {
     "id": "bird",
@@ -589,7 +896,11 @@
     "zh": "鸟",
     "grade": "1B",
     "theme": "动物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "鸟",
+      "鸟儿"
+    ]
   },
   {
     "id": "bee",
@@ -597,7 +908,11 @@
     "zh": "蜜蜂",
     "grade": "1B",
     "theme": "动物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "蜜蜂",
+      "蜂"
+    ]
   },
   {
     "id": "butterfly",
@@ -605,7 +920,10 @@
     "zh": "蝴蝶",
     "grade": "1B",
     "theme": "动物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "蝴蝶"
+    ]
   },
   {
     "id": "panda",
@@ -613,7 +931,11 @@
     "zh": "熊猫",
     "grade": "1B",
     "theme": "动物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "熊猫",
+      "大熊猫"
+    ]
   },
   {
     "id": "monkey",
@@ -621,7 +943,11 @@
     "zh": "猴子",
     "grade": "1B",
     "theme": "动物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "猴子",
+      "猴"
+    ]
   },
   {
     "id": "tiger",
@@ -629,7 +955,11 @@
     "zh": "老虎",
     "grade": "1B",
     "theme": "动物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "老虎",
+      "虎"
+    ]
   },
   {
     "id": "bear",
@@ -637,7 +967,10 @@
     "zh": "熊",
     "grade": "1B",
     "theme": "动物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "熊"
+    ]
   },
   {
     "id": "lion",
@@ -645,7 +978,11 @@
     "zh": "狮子",
     "grade": "1B",
     "theme": "动物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "狮子",
+      "狮"
+    ]
   },
   {
     "id": "weather",
@@ -653,7 +990,11 @@
     "zh": "天气",
     "grade": "1B",
     "theme": "天气季节",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "天气",
+      "气候"
+    ]
   },
   {
     "id": "sunny",
@@ -661,7 +1002,12 @@
     "zh": "晴朗的",
     "grade": "1B",
     "theme": "天气季节",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "晴朗的",
+      "晴的",
+      "晴"
+    ]
   },
   {
     "id": "rainy",
@@ -669,7 +1015,12 @@
     "zh": "下雨的",
     "grade": "1B",
     "theme": "天气季节",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "下雨的",
+      "多雨的",
+      "阴雨的"
+    ]
   },
   {
     "id": "windy",
@@ -677,7 +1028,12 @@
     "zh": "刮风的",
     "grade": "1B",
     "theme": "天气季节",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "刮风的",
+      "有风的",
+      "风大的"
+    ]
   },
   {
     "id": "cloudy",
@@ -685,7 +1041,12 @@
     "zh": "多云的",
     "grade": "1B",
     "theme": "天气季节",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "多云的",
+      "阴天的",
+      "阴的"
+    ]
   },
   {
     "id": "spring",
@@ -693,7 +1054,11 @@
     "zh": "春天",
     "grade": "1B",
     "theme": "天气季节",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "春天",
+      "春季"
+    ]
   },
   {
     "id": "summer",
@@ -701,7 +1066,11 @@
     "zh": "夏天",
     "grade": "1B",
     "theme": "天气季节",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "夏天",
+      "夏季"
+    ]
   },
   {
     "id": "autumn",
@@ -709,7 +1078,11 @@
     "zh": "秋天",
     "grade": "1B",
     "theme": "天气季节",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "秋天",
+      "秋季"
+    ]
   },
   {
     "id": "winter",
@@ -717,7 +1090,11 @@
     "zh": "冬天",
     "grade": "1B",
     "theme": "天气季节",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "冬天",
+      "冬季"
+    ]
   },
   {
     "id": "hot",
@@ -725,7 +1102,12 @@
     "zh": "热的",
     "grade": "1B",
     "theme": "天气季节",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "热的",
+      "炎热的",
+      "很热"
+    ]
   },
   {
     "id": "warm",
@@ -733,7 +1115,12 @@
     "zh": "温暖的",
     "grade": "1B",
     "theme": "天气季节",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "温暖的",
+      "暖和",
+      "暖和的"
+    ]
   },
   {
     "id": "cool",
@@ -741,7 +1128,12 @@
     "zh": "凉爽的",
     "grade": "1B",
     "theme": "天气季节",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "凉爽的",
+      "凉快的",
+      "清凉的"
+    ]
   },
   {
     "id": "cold",
@@ -749,7 +1141,12 @@
     "zh": "冷的",
     "grade": "1B",
     "theme": "天气季节",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "冷的",
+      "寒冷的",
+      "很冷"
+    ]
   },
   {
     "id": "clothes",
@@ -757,7 +1154,12 @@
     "zh": "衣服",
     "grade": "1B",
     "theme": "服装",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "衣服",
+      "衣物",
+      "衣裳"
+    ]
   },
   {
     "id": "tshirt",
@@ -765,7 +1167,12 @@
     "zh": "T恤",
     "grade": "1B",
     "theme": "服装",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "短袖衫",
+      "汗衫",
+      "短袖"
+    ]
   },
   {
     "id": "dress",
@@ -773,7 +1180,12 @@
     "zh": "连衣裙",
     "grade": "1B",
     "theme": "服装",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "连衣裙",
+      "裙子",
+      "连身裙"
+    ]
   },
   {
     "id": "blouse",
@@ -781,7 +1193,12 @@
     "zh": "女衬衫",
     "grade": "1B",
     "theme": "服装",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "女衬衫",
+      "衬衫",
+      "女衬衣"
+    ]
   },
   {
     "id": "shorts",
@@ -789,7 +1206,10 @@
     "zh": "短裤",
     "grade": "1B",
     "theme": "服装",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "短裤"
+    ]
   },
   {
     "id": "trousers",
@@ -797,7 +1217,11 @@
     "zh": "长裤",
     "grade": "1B",
     "theme": "服装",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "长裤",
+      "裤子"
+    ]
   },
   {
     "id": "hat",
@@ -805,7 +1229,10 @@
     "zh": "帽子",
     "grade": "1B",
     "theme": "服装",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "帽子"
+    ]
   },
   {
     "id": "shoes",
@@ -813,7 +1240,11 @@
     "zh": "鞋子",
     "grade": "1B",
     "theme": "服装",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "鞋子",
+      "鞋"
+    ]
   },
   {
     "id": "socks",
@@ -821,7 +1252,11 @@
     "zh": "袜子",
     "grade": "1B",
     "theme": "服装",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "袜子",
+      "袜"
+    ]
   },
   {
     "id": "ball",
@@ -829,7 +1264,10 @@
     "zh": "球",
     "grade": "1B",
     "theme": "玩具",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "球"
+    ]
   },
   {
     "id": "kite",
@@ -837,7 +1275,10 @@
     "zh": "风筝",
     "grade": "1B",
     "theme": "玩具",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "风筝"
+    ]
   },
   {
     "id": "doll",
@@ -845,7 +1286,11 @@
     "zh": "娃娃",
     "grade": "1B",
     "theme": "玩具",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "娃娃",
+      "玩偶"
+    ]
   },
   {
     "id": "bicycle",
@@ -853,7 +1298,12 @@
     "zh": "自行车",
     "grade": "1B",
     "theme": "玩具",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "自行车",
+      "单车",
+      "脚踏车"
+    ]
   },
   {
     "id": "toy_car",
@@ -861,7 +1311,11 @@
     "zh": "玩具车",
     "grade": "1B",
     "theme": "玩具",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "玩具车",
+      "玩具汽车"
+    ]
   },
   {
     "id": "toy_boat",
@@ -869,7 +1323,11 @@
     "zh": "玩具船",
     "grade": "1B",
     "theme": "玩具",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "玩具船",
+      "小船玩具"
+    ]
   },
   {
     "id": "toy_train",
@@ -877,7 +1335,11 @@
     "zh": "玩具火车",
     "grade": "1B",
     "theme": "玩具",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "玩具火车",
+      "小火车玩具"
+    ]
   },
   {
     "id": "gift",
@@ -885,7 +1347,11 @@
     "zh": "礼物",
     "grade": "1B",
     "theme": "玩具",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "礼物",
+      "礼品"
+    ]
   },
   {
     "id": "swing",
@@ -893,7 +1359,10 @@
     "zh": "秋千",
     "grade": "1B",
     "theme": "游乐场",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "秋千"
+    ]
   },
   {
     "id": "slide",
@@ -901,7 +1370,10 @@
     "zh": "滑梯",
     "grade": "1B",
     "theme": "游乐场",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "滑梯"
+    ]
   },
   {
     "id": "seesaw",
@@ -909,7 +1381,10 @@
     "zh": "跷跷板",
     "grade": "1B",
     "theme": "游乐场",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "跷跷板"
+    ]
   },
   {
     "id": "park",
@@ -917,7 +1392,10 @@
     "zh": "公园",
     "grade": "2A",
     "theme": "场所",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "公园"
+    ]
   },
   {
     "id": "road",
@@ -925,7 +1403,12 @@
     "zh": "马路",
     "grade": "2A",
     "theme": "场所",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "马路",
+      "道路",
+      "路"
+    ]
   },
   {
     "id": "building",
@@ -933,7 +1416,12 @@
     "zh": "楼房",
     "grade": "2A",
     "theme": "场所",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "楼房",
+      "大楼",
+      "楼"
+    ]
   },
   {
     "id": "bin",
@@ -941,7 +1429,11 @@
     "zh": "垃圾桶",
     "grade": "2A",
     "theme": "场所",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "垃圾桶",
+      "垃圾箱"
+    ]
   },
   {
     "id": "school",
@@ -949,7 +1441,10 @@
     "zh": "学校",
     "grade": "2A",
     "theme": "场所",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "学校"
+    ]
   },
   {
     "id": "bus",
@@ -957,7 +1452,12 @@
     "zh": "公交车",
     "grade": "2A",
     "theme": "交通",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "公交车",
+      "公共汽车",
+      "巴士"
+    ]
   },
   {
     "id": "car",
@@ -979,7 +1479,12 @@
     "zh": "出租车",
     "grade": "2A",
     "theme": "交通",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "出租车",
+      "的士",
+      "计程车"
+    ]
   },
   {
     "id": "train",
@@ -987,7 +1492,11 @@
     "zh": "火车",
     "grade": "2A",
     "theme": "交通",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "火车",
+      "列车"
+    ]
   },
   {
     "id": "plane",
@@ -995,7 +1504,11 @@
     "zh": "飞机",
     "grade": "2A",
     "theme": "交通",
-    "syn": "aircraft"
+    "syn": "aircraft",
+    "accept": [
+      "飞机",
+      "客机"
+    ]
   },
   {
     "id": "ferry",
@@ -1003,7 +1516,12 @@
     "zh": "渡轮",
     "grade": "2A",
     "theme": "交通",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "渡轮",
+      "轮渡",
+      "渡船"
+    ]
   },
   {
     "id": "hot_dog",
@@ -1011,7 +1529,10 @@
     "zh": "热狗",
     "grade": "2A",
     "theme": "食物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "热狗"
+    ]
   },
   {
     "id": "pizza",
@@ -1019,7 +1540,12 @@
     "zh": "披萨",
     "grade": "2A",
     "theme": "食物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "披萨",
+      "比萨",
+      "匹萨"
+    ]
   },
   {
     "id": "hamburger",
@@ -1027,7 +1553,11 @@
     "zh": "汉堡包",
     "grade": "2A",
     "theme": "食物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "汉堡包",
+      "汉堡"
+    ]
   },
   {
     "id": "pie",
@@ -1035,7 +1565,11 @@
     "zh": "派",
     "grade": "2A",
     "theme": "食物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "派",
+      "馅饼"
+    ]
   },
   {
     "id": "run",
@@ -1043,7 +1577,11 @@
     "zh": "跑",
     "grade": "2A",
     "theme": "动作",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "跑",
+      "奔跑"
+    ]
   },
   {
     "id": "swim",
@@ -1051,7 +1589,11 @@
     "zh": "游泳",
     "grade": "2A",
     "theme": "动作",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "游泳",
+      "游水"
+    ]
   },
   {
     "id": "sleep",
@@ -1059,7 +1601,11 @@
     "zh": "睡觉",
     "grade": "2A",
     "theme": "动作",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "睡觉",
+      "睡眠"
+    ]
   },
   {
     "id": "play",
@@ -1067,7 +1613,12 @@
     "zh": "玩",
     "grade": "2A",
     "theme": "动作",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "玩",
+      "玩耍",
+      "游玩"
+    ]
   },
   {
     "id": "skip",
@@ -1075,7 +1626,10 @@
     "zh": "跳绳",
     "grade": "2A",
     "theme": "动作",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "跳绳"
+    ]
   },
   {
     "id": "ride",
@@ -1083,7 +1637,11 @@
     "zh": "骑",
     "grade": "2A",
     "theme": "动作",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "骑",
+      "骑行"
+    ]
   },
   {
     "id": "fly",
@@ -1091,7 +1649,11 @@
     "zh": "飞",
     "grade": "2A",
     "theme": "动作",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "飞",
+      "飞行"
+    ]
   },
   {
     "id": "teacher",
@@ -1099,7 +1661,11 @@
     "zh": "老师",
     "grade": "2B",
     "theme": "职业",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "老师",
+      "教师"
+    ]
   },
   {
     "id": "doctor",
@@ -1107,7 +1673,11 @@
     "zh": "医生",
     "grade": "2B",
     "theme": "职业",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "医生",
+      "大夫"
+    ]
   },
   {
     "id": "nurse",
@@ -1115,7 +1685,10 @@
     "zh": "护士",
     "grade": "2B",
     "theme": "职业",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "护士"
+    ]
   },
   {
     "id": "cook",
@@ -1123,7 +1696,11 @@
     "zh": "厨师",
     "grade": "2B",
     "theme": "职业",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "厨师",
+      "厨子"
+    ]
   },
   {
     "id": "driver",
@@ -1131,7 +1708,11 @@
     "zh": "司机",
     "grade": "2B",
     "theme": "职业",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "司机",
+      "驾驶员"
+    ]
   },
   {
     "id": "fireman",
@@ -1139,7 +1720,11 @@
     "zh": "消防员",
     "grade": "2B",
     "theme": "职业",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "消防员",
+      "消防队员"
+    ]
   },
   {
     "id": "farmer",
@@ -1147,7 +1732,11 @@
     "zh": "农民",
     "grade": "2B",
     "theme": "职业",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "农民",
+      "农夫"
+    ]
   },
   {
     "id": "fisherman",
@@ -1155,7 +1744,11 @@
     "zh": "渔夫",
     "grade": "2B",
     "theme": "职业",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "渔夫",
+      "渔民"
+    ]
   },
   {
     "id": "uncle",
@@ -1163,7 +1756,13 @@
     "zh": "叔叔",
     "grade": "2B",
     "theme": "家庭",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "叔叔",
+      "伯伯",
+      "舅舅",
+      "叔父"
+    ]
   },
   {
     "id": "aunt",
@@ -1171,7 +1770,13 @@
     "zh": "阿姨",
     "grade": "2B",
     "theme": "家庭",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "阿姨",
+      "姑姑",
+      "姨妈",
+      "婶婶"
+    ]
   },
   {
     "id": "cousin",
@@ -1179,7 +1784,13 @@
     "zh": "表亲",
     "grade": "2B",
     "theme": "家庭",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "表亲",
+      "堂亲",
+      "表兄弟",
+      "表姐妹"
+    ]
   },
   {
     "id": "friend",
@@ -1187,7 +1798,12 @@
     "zh": "朋友",
     "grade": "2B",
     "theme": "称呼",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "朋友",
+      "好友",
+      "伙伴"
+    ]
   },
   {
     "id": "classmate",
@@ -1195,7 +1811,11 @@
     "zh": "同学",
     "grade": "2B",
     "theme": "称呼",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "同学",
+      "同班同学"
+    ]
   },
   {
     "id": "miss",
@@ -1203,7 +1823,11 @@
     "zh": "小姐",
     "grade": "2B",
     "theme": "称呼",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "小姐",
+      "女士"
+    ]
   },
   {
     "id": "mr",
@@ -1211,7 +1835,10 @@
     "zh": "先生",
     "grade": "2B",
     "theme": "称呼",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "先生"
+    ]
   },
   {
     "id": "mrs",
@@ -1219,7 +1846,11 @@
     "zh": "夫人",
     "grade": "2B",
     "theme": "称呼",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "夫人",
+      "太太"
+    ]
   },
   {
     "id": "card",
@@ -1227,7 +1858,11 @@
     "zh": "卡片",
     "grade": "2B",
     "theme": "节日",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "卡片",
+      "卡"
+    ]
   },
   {
     "id": "firework",
@@ -1235,7 +1870,12 @@
     "zh": "烟花",
     "grade": "2B",
     "theme": "节日",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "烟花",
+      "烟火",
+      "礼花"
+    ]
   },
   {
     "id": "firecracker",
@@ -1243,7 +1883,12 @@
     "zh": "鞭炮",
     "grade": "2B",
     "theme": "节日",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "鞭炮",
+      "爆竹",
+      "炮仗"
+    ]
   },
   {
     "id": "new_year",
@@ -1251,7 +1896,11 @@
     "zh": "新年",
     "grade": "2B",
     "theme": "节日",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "新年",
+      "元旦"
+    ]
   },
   {
     "id": "party",
@@ -1259,7 +1908,12 @@
     "zh": "聚会",
     "grade": "2B",
     "theme": "节日",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "聚会",
+      "派对",
+      "联欢会"
+    ]
   },
   {
     "id": "classroom",
@@ -1267,7 +1921,11 @@
     "zh": "教室",
     "grade": "3A",
     "theme": "学校",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "教室",
+      "课室"
+    ]
   },
   {
     "id": "library",
@@ -1275,7 +1933,11 @@
     "zh": "图书馆",
     "grade": "3A",
     "theme": "学校",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "图书馆",
+      "图书室"
+    ]
   },
   {
     "id": "hall",
@@ -1283,7 +1945,12 @@
     "zh": "大厅",
     "grade": "3A",
     "theme": "学校",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "大厅",
+      "礼堂",
+      "厅堂"
+    ]
   },
   {
     "id": "playground",
@@ -1291,7 +1958,12 @@
     "zh": "操场",
     "grade": "3A",
     "theme": "学校",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "操场",
+      "运动场",
+      "游乐场"
+    ]
   },
   {
     "id": "toilet",
@@ -1299,7 +1971,13 @@
     "zh": "厕所",
     "grade": "3A",
     "theme": "学校",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "厕所",
+      "卫生间",
+      "洗手间",
+      "茅房"
+    ]
   },
   {
     "id": "fat",
@@ -1307,7 +1985,12 @@
     "zh": "胖的",
     "grade": "3A",
     "theme": "形容词",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "胖的",
+      "肥胖的",
+      "肥的"
+    ]
   },
   {
     "id": "thin",
@@ -1315,7 +1998,11 @@
     "zh": "瘦的",
     "grade": "3A",
     "theme": "形容词",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "瘦的",
+      "瘦削的"
+    ]
   },
   {
     "id": "tall",
@@ -1323,7 +2010,12 @@
     "zh": "高的",
     "grade": "3A",
     "theme": "形容词",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "高的",
+      "高大的",
+      "高个的"
+    ]
   },
   {
     "id": "short",
@@ -1331,7 +2023,12 @@
     "zh": "矮的",
     "grade": "3A",
     "theme": "形容词",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "矮的",
+      "矮小的",
+      "低矮的"
+    ]
   },
   {
     "id": "big",
@@ -1339,7 +2036,11 @@
     "zh": "大的",
     "grade": "3A",
     "theme": "形容词",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "大的",
+      "巨大的"
+    ]
   },
   {
     "id": "small",
@@ -1347,7 +2048,11 @@
     "zh": "小的",
     "grade": "3A",
     "theme": "形容词",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "小的",
+      "细小的"
+    ]
   },
   {
     "id": "beautiful",
@@ -1355,7 +2060,13 @@
     "zh": "美丽的",
     "grade": "3A",
     "theme": "形容词",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "美丽的",
+      "漂亮",
+      "好看",
+      "美"
+    ]
   },
   {
     "id": "head",
@@ -1363,7 +2074,12 @@
     "zh": "头",
     "grade": "3A",
     "theme": "身体",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "头",
+      "脑袋",
+      "头部"
+    ]
   },
   {
     "id": "shoulder",
@@ -1371,7 +2087,12 @@
     "zh": "肩膀",
     "grade": "3A",
     "theme": "身体",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "肩膀",
+      "肩",
+      "肩头"
+    ]
   },
   {
     "id": "knee",
@@ -1379,7 +2100,12 @@
     "zh": "膝盖",
     "grade": "3A",
     "theme": "身体",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "膝盖",
+      "膝",
+      "膝关节"
+    ]
   },
   {
     "id": "body",
@@ -1387,7 +2113,12 @@
     "zh": "身体",
     "grade": "3A",
     "theme": "身体",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "身体",
+      "身子",
+      "躯体"
+    ]
   },
   {
     "id": "flower",
@@ -1395,7 +2126,12 @@
     "zh": "花",
     "grade": "3A",
     "theme": "植物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "花",
+      "花朵",
+      "花儿"
+    ]
   },
   {
     "id": "leaf",
@@ -1403,7 +2139,12 @@
     "zh": "叶子",
     "grade": "3A",
     "theme": "植物",
-    "syn": "leaf"
+    "syn": "leaf",
+    "accept": [
+      "叶子",
+      "树叶",
+      "叶片"
+    ]
   },
   {
     "id": "leaves",
@@ -1411,7 +2152,12 @@
     "zh": "树叶",
     "grade": "3A",
     "theme": "植物",
-    "syn": "leaf"
+    "syn": "leaf",
+    "accept": [
+      "树叶",
+      "叶子",
+      "叶片"
+    ]
   },
   {
     "id": "branch",
@@ -1419,7 +2165,12 @@
     "zh": "树枝",
     "grade": "3A",
     "theme": "植物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "树枝",
+      "枝条",
+      "枝"
+    ]
   },
   {
     "id": "root",
@@ -1427,7 +2178,12 @@
     "zh": "根",
     "grade": "3A",
     "theme": "植物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "根",
+      "根部",
+      "根须"
+    ]
   },
   {
     "id": "eleven",
@@ -1435,7 +2191,10 @@
     "zh": "十一",
     "grade": "3A",
     "theme": "数字",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "十一"
+    ]
   },
   {
     "id": "twelve",
@@ -1443,7 +2202,10 @@
     "zh": "十二",
     "grade": "3A",
     "theme": "数字",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "十二"
+    ]
   },
   {
     "id": "thirteen",
@@ -1451,7 +2213,10 @@
     "zh": "十三",
     "grade": "3A",
     "theme": "数字",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "十三"
+    ]
   },
   {
     "id": "fourteen",
@@ -1459,7 +2224,10 @@
     "zh": "十四",
     "grade": "3A",
     "theme": "数字",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "十四"
+    ]
   },
   {
     "id": "fifteen",
@@ -1467,7 +2235,10 @@
     "zh": "十五",
     "grade": "3A",
     "theme": "数字",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "十五"
+    ]
   },
   {
     "id": "aeroplane",
@@ -1475,7 +2246,10 @@
     "zh": "飞机",
     "grade": "3B",
     "theme": "交通",
-    "syn": "aircraft"
+    "syn": "aircraft",
+    "accept": [
+      "飞机"
+    ]
   },
   {
     "id": "skateboard",
@@ -1483,7 +2257,10 @@
     "zh": "滑板",
     "grade": "3B",
     "theme": "交通",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "滑板"
+    ]
   },
   {
     "id": "ship",
@@ -1491,7 +2268,12 @@
     "zh": "轮船",
     "grade": "3B",
     "theme": "交通",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "轮船",
+      "船",
+      "大船"
+    ]
   },
   {
     "id": "circle",
@@ -1499,7 +2281,12 @@
     "zh": "圆形",
     "grade": "3B",
     "theme": "形状",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "圆形",
+      "圆",
+      "圆圈"
+    ]
   },
   {
     "id": "triangle",
@@ -1507,7 +2294,11 @@
     "zh": "三角形",
     "grade": "3B",
     "theme": "形状",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "三角形",
+      "三角"
+    ]
   },
   {
     "id": "rectangle",
@@ -1515,7 +2306,11 @@
     "zh": "长方形",
     "grade": "3B",
     "theme": "形状",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "长方形",
+      "矩形"
+    ]
   },
   {
     "id": "hear",
@@ -1523,7 +2318,11 @@
     "zh": "听见",
     "grade": "3B",
     "theme": "感官",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "听见",
+      "听到"
+    ]
   },
   {
     "id": "listen",
@@ -1531,7 +2330,11 @@
     "zh": "听",
     "grade": "3B",
     "theme": "感官",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "听",
+      "倾听"
+    ]
   },
   {
     "id": "see",
@@ -1539,7 +2342,11 @@
     "zh": "看见",
     "grade": "3B",
     "theme": "感官",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "看见",
+      "看到"
+    ]
   },
   {
     "id": "touch",
@@ -1547,7 +2354,13 @@
     "zh": "摸",
     "grade": "3B",
     "theme": "感官",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "摸",
+      "触摸",
+      "碰",
+      "触碰"
+    ]
   },
   {
     "id": "taste",
@@ -1555,7 +2368,11 @@
     "zh": "尝",
     "grade": "3B",
     "theme": "感官",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "尝",
+      "品尝"
+    ]
   },
   {
     "id": "smell",
@@ -1563,7 +2380,11 @@
     "zh": "闻",
     "grade": "3B",
     "theme": "感官",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "闻",
+      "嗅"
+    ]
   },
   {
     "id": "can",
@@ -1571,7 +2392,12 @@
     "zh": "能",
     "grade": "3B",
     "theme": "常用表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "能",
+      "会",
+      "可以"
+    ]
   },
   {
     "id": "cannot",
@@ -1579,7 +2405,12 @@
     "zh": "不能",
     "grade": "3B",
     "theme": "常用表达",
-    "syn": "cannot"
+    "syn": "cannot",
+    "accept": [
+      "不能",
+      "不会",
+      "不可以"
+    ]
   },
   {
     "id": "cant",
@@ -1587,7 +2418,12 @@
     "zh": "不能",
     "grade": "3B",
     "theme": "常用表达",
-    "syn": "cannot"
+    "syn": "cannot",
+    "accept": [
+      "不能",
+      "不会",
+      "不可以"
+    ]
   },
   {
     "id": "do_not",
@@ -1595,7 +2431,12 @@
     "zh": "不",
     "grade": "3B",
     "theme": "常用表达",
-    "syn": "donot"
+    "syn": "donot",
+    "accept": [
+      "不",
+      "不要",
+      "别"
+    ]
   },
   {
     "id": "dont",
@@ -1603,7 +2444,12 @@
     "zh": "不要",
     "grade": "3B",
     "theme": "常用表达",
-    "syn": "donot"
+    "syn": "donot",
+    "accept": [
+      "不要",
+      "别",
+      "不"
+    ]
   },
   {
     "id": "let_us",
@@ -1611,7 +2457,12 @@
     "zh": "让我们",
     "grade": "3B",
     "theme": "常用表达",
-    "syn": "letus"
+    "syn": "letus",
+    "accept": [
+      "让我们",
+      "咱们",
+      "我们"
+    ]
   },
   {
     "id": "lets",
@@ -1619,7 +2470,12 @@
     "zh": "让我们",
     "grade": "3B",
     "theme": "常用表达",
-    "syn": "letus"
+    "syn": "letus",
+    "accept": [
+      "让我们",
+      "咱们",
+      "我们"
+    ]
   },
   {
     "id": "some",
@@ -1627,7 +2483,12 @@
     "zh": "一些",
     "grade": "3B",
     "theme": "常用表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "一些",
+      "有些",
+      "一点"
+    ]
   },
   {
     "id": "sure",
@@ -1635,7 +2496,12 @@
     "zh": "当然",
     "grade": "3B",
     "theme": "常用表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "当然",
+      "好的",
+      "行"
+    ]
   },
   {
     "id": "together",
@@ -1643,7 +2509,13 @@
     "zh": "一起",
     "grade": "3B",
     "theme": "常用表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "一起",
+      "一同",
+      "共同",
+      "一块"
+    ]
   },
   {
     "id": "river",
@@ -1651,7 +2523,13 @@
     "zh": "河",
     "grade": "3B",
     "theme": "自然",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "河",
+      "河流",
+      "江河",
+      "江"
+    ]
   },
   {
     "id": "beach",
@@ -1659,7 +2537,13 @@
     "zh": "海滩",
     "grade": "3B",
     "theme": "自然",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "海滩",
+      "沙滩",
+      "海边",
+      "滩"
+    ]
   },
   {
     "id": "picnic",
@@ -1667,7 +2551,11 @@
     "zh": "野餐",
     "grade": "3B",
     "theme": "自然",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "野餐",
+      "郊游"
+    ]
   },
   {
     "id": "stand_up",
@@ -1675,7 +2563,12 @@
     "zh": "起立",
     "grade": "common",
     "theme": "短语",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "起立",
+      "站起",
+      "站起来"
+    ]
   },
   {
     "id": "sit_down",
@@ -1683,7 +2576,12 @@
     "zh": "坐下",
     "grade": "common",
     "theme": "短语",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "坐下",
+      "坐",
+      "坐下来"
+    ]
   },
   {
     "id": "come_here",
@@ -1691,7 +2589,12 @@
     "zh": "过来",
     "grade": "common",
     "theme": "短语",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "过来",
+      "来",
+      "来这里"
+    ]
   },
   {
     "id": "go_away",
@@ -1699,7 +2602,12 @@
     "zh": "走开",
     "grade": "common",
     "theme": "短语",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "走开",
+      "离开",
+      "走"
+    ]
   },
   {
     "id": "look_at",
@@ -1707,7 +2615,13 @@
     "zh": "看",
     "grade": "common",
     "theme": "短语",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "看",
+      "瞧",
+      "望",
+      "瞅"
+    ]
   },
   {
     "id": "listen_to",
@@ -1715,7 +2629,12 @@
     "zh": "听",
     "grade": "common",
     "theme": "短语",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "听",
+      "倾听",
+      "聆听"
+    ]
   },
   {
     "id": "would_like",
@@ -1723,7 +2642,12 @@
     "zh": "想要",
     "grade": "common",
     "theme": "短语",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "想要",
+      "想",
+      "要"
+    ]
   },
   {
     "id": "how_many",
@@ -1731,7 +2655,11 @@
     "zh": "多少",
     "grade": "common",
     "theme": "短语",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "多少",
+      "几"
+    ]
   },
   {
     "id": "good_morning",
@@ -1739,7 +2667,12 @@
     "zh": "早上好",
     "grade": "common",
     "theme": "短语",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "早上好",
+      "早安",
+      "早"
+    ]
   },
   {
     "id": "good_afternoon",
@@ -1747,7 +2680,10 @@
     "zh": "下午好",
     "grade": "common",
     "theme": "短语",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "下午好"
+    ]
   },
   {
     "id": "good_evening",
@@ -1755,7 +2691,11 @@
     "zh": "晚上好",
     "grade": "common",
     "theme": "短语",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "晚上好",
+      "晚安"
+    ]
   },
   {
     "id": "he",
@@ -1763,7 +2703,10 @@
     "zh": "他",
     "grade": "common",
     "theme": "代词冠词",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "他"
+    ]
   },
   {
     "id": "she",
@@ -1771,7 +2714,10 @@
     "zh": "她",
     "grade": "common",
     "theme": "代词冠词",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "她"
+    ]
   },
   {
     "id": "it",
@@ -1779,7 +2725,10 @@
     "zh": "它",
     "grade": "common",
     "theme": "代词冠词",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "它"
+    ]
   },
   {
     "id": "the",
@@ -1788,6 +2737,10 @@
     "grade": "common",
     "theme": "代词冠词",
     "syn": null,
+    "accept": [
+      "这",
+      "那个"
+    ],
     "skipTyped": true
   },
   {
@@ -1797,6 +2750,10 @@
     "grade": "common",
     "theme": "代词冠词",
     "syn": "article",
+    "accept": [
+      "一个",
+      "一"
+    ],
     "skipTyped": true
   },
   {
@@ -1806,6 +2763,10 @@
     "grade": "common",
     "theme": "代词冠词",
     "syn": "article",
+    "accept": [
+      "一个",
+      "一"
+    ],
     "skipTyped": true
   },
   {
@@ -1814,7 +2775,12 @@
     "zh": "天",
     "grade": "4A",
     "theme": "时间",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "天",
+      "日",
+      "日子"
+    ]
   },
   {
     "id": "week",
@@ -1822,7 +2788,12 @@
     "zh": "周",
     "grade": "4A",
     "theme": "时间",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "周",
+      "星期",
+      "礼拜"
+    ]
   },
   {
     "id": "weekend",
@@ -1830,7 +2801,11 @@
     "zh": "周末",
     "grade": "4A",
     "theme": "时间",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "周末",
+      "双休日"
+    ]
   },
   {
     "id": "today",
@@ -1838,7 +2813,11 @@
     "zh": "今天",
     "grade": "4A",
     "theme": "时间",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "今天",
+      "今日"
+    ]
   },
   {
     "id": "soon",
@@ -1846,7 +2825,13 @@
     "zh": "很快",
     "grade": "4A",
     "theme": "时间",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "很快",
+      "马上",
+      "不久",
+      "快要"
+    ]
   },
   {
     "id": "first",
@@ -1854,7 +2839,11 @@
     "zh": "第一",
     "grade": "4A",
     "theme": "时间",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "第一",
+      "首个"
+    ]
   },
   {
     "id": "second",
@@ -1862,7 +2851,10 @@
     "zh": "第二",
     "grade": "4A",
     "theme": "时间",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "第二"
+    ]
   },
   {
     "id": "third",
@@ -1870,7 +2862,10 @@
     "zh": "第三",
     "grade": "4A",
     "theme": "时间",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "第三"
+    ]
   },
   {
     "id": "begin",
@@ -1878,7 +2873,12 @@
     "zh": "开始",
     "grade": "4A",
     "theme": "时间",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "开始",
+      "开端",
+      "起始"
+    ]
   },
   {
     "id": "end",
@@ -1886,7 +2886,12 @@
     "zh": "结束",
     "grade": "4A",
     "theme": "时间",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "结束",
+      "完结",
+      "终了"
+    ]
   },
   {
     "id": "partner",
@@ -1894,7 +2899,12 @@
     "zh": "搭档",
     "grade": "4A",
     "theme": "人物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "搭档",
+      "伙伴",
+      "同伴"
+    ]
   },
   {
     "id": "student",
@@ -1902,7 +2912,11 @@
     "zh": "学生",
     "grade": "4A",
     "theme": "人物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "学生",
+      "学员"
+    ]
   },
   {
     "id": "study",
@@ -1910,7 +2924,12 @@
     "zh": "学习",
     "grade": "4A",
     "theme": "学校学习",
-    "syn": "study_learn"
+    "syn": "study_learn",
+    "accept": [
+      "学习",
+      "读书",
+      "念书"
+    ]
   },
   {
     "id": "learn",
@@ -1918,7 +2937,12 @@
     "zh": "学会",
     "grade": "4A",
     "theme": "学校学习",
-    "syn": "study_learn"
+    "syn": "study_learn",
+    "accept": [
+      "学会",
+      "学到",
+      "掌握"
+    ]
   },
   {
     "id": "computer",
@@ -1926,7 +2950,11 @@
     "zh": "电脑",
     "grade": "4A",
     "theme": "学校学习",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "电脑",
+      "计算机"
+    ]
   },
   {
     "id": "project",
@@ -1934,7 +2962,12 @@
     "zh": "项目",
     "grade": "4A",
     "theme": "学校学习",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "项目",
+      "工程",
+      "课题"
+    ]
   },
   {
     "id": "music",
@@ -1942,7 +2975,12 @@
     "zh": "音乐",
     "grade": "4A",
     "theme": "学校学习",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "音乐",
+      "乐曲",
+      "曲子"
+    ]
   },
   {
     "id": "art",
@@ -1950,7 +2988,12 @@
     "zh": "美术",
     "grade": "4A",
     "theme": "学校学习",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "美术",
+      "艺术",
+      "绘画"
+    ]
   },
   {
     "id": "story",
@@ -1958,7 +3001,11 @@
     "zh": "故事",
     "grade": "4A",
     "theme": "学校学习",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "故事",
+      "传说"
+    ]
   },
   {
     "id": "room",
@@ -1966,7 +3013,12 @@
     "zh": "房间",
     "grade": "4A",
     "theme": "物品场所",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "房间",
+      "屋子",
+      "室"
+    ]
   },
   {
     "id": "wall",
@@ -1974,7 +3026,12 @@
     "zh": "墙",
     "grade": "4A",
     "theme": "物品场所",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "墙",
+      "墙壁",
+      "墙面"
+    ]
   },
   {
     "id": "floor",
@@ -1982,7 +3039,12 @@
     "zh": "地板",
     "grade": "4A",
     "theme": "物品场所",
-    "syn": "floor_ground"
+    "syn": "floor_ground",
+    "accept": [
+      "地板",
+      "地面",
+      "地"
+    ]
   },
   {
     "id": "ground",
@@ -1990,7 +3052,12 @@
     "zh": "地面",
     "grade": "4A",
     "theme": "物品场所",
-    "syn": "floor_ground"
+    "syn": "floor_ground",
+    "accept": [
+      "地面",
+      "地",
+      "地上"
+    ]
   },
   {
     "id": "field",
@@ -1998,7 +3065,12 @@
     "zh": "场地",
     "grade": "4A",
     "theme": "物品场所",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "场地",
+      "田野",
+      "田地"
+    ]
   },
   {
     "id": "place",
@@ -2006,7 +3078,12 @@
     "zh": "地方",
     "grade": "4A",
     "theme": "物品场所",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "地方",
+      "地点",
+      "场所"
+    ]
   },
   {
     "id": "umbrella",
@@ -2014,7 +3091,12 @@
     "zh": "伞",
     "grade": "4A",
     "theme": "物品场所",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "伞",
+      "雨伞",
+      "阳伞"
+    ]
   },
   {
     "id": "win",
@@ -2022,7 +3104,12 @@
     "zh": "赢",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "赢",
+      "获胜",
+      "取胜"
+    ]
   },
   {
     "id": "spell",
@@ -2030,7 +3117,12 @@
     "zh": "拼写",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "拼写",
+      "拼读",
+      "拼字"
+    ]
   },
   {
     "id": "plan",
@@ -2038,7 +3130,13 @@
     "zh": "计划",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "计划",
+      "打算",
+      "规划",
+      "方案"
+    ]
   },
   {
     "id": "talk",
@@ -2046,7 +3144,13 @@
     "zh": "谈话",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "谈话",
+      "说话",
+      "交谈",
+      "聊天"
+    ]
   },
   {
     "id": "tell",
@@ -2054,7 +3158,12 @@
     "zh": "告诉",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "告诉",
+      "告知",
+      "讲给"
+    ]
   },
   {
     "id": "guess",
@@ -2062,7 +3171,12 @@
     "zh": "猜",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "猜",
+      "猜测",
+      "猜想"
+    ]
   },
   {
     "id": "try",
@@ -2070,7 +3184,12 @@
     "zh": "尝试",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "尝试",
+      "试试",
+      "试着"
+    ]
   },
   {
     "id": "know",
@@ -2078,7 +3197,12 @@
     "zh": "知道",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "知道",
+      "晓得",
+      "了解"
+    ]
   },
   {
     "id": "meet",
@@ -2086,7 +3210,13 @@
     "zh": "遇见",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "遇见",
+      "碰到",
+      "遇到",
+      "相见"
+    ]
   },
   {
     "id": "want",
@@ -2094,7 +3224,12 @@
     "zh": "想要",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "想要",
+      "想",
+      "要"
+    ]
   },
   {
     "id": "made",
@@ -2102,7 +3237,12 @@
     "zh": "制作",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "制作",
+      "制造",
+      "做成"
+    ]
   },
   {
     "id": "shall",
@@ -2110,7 +3250,12 @@
     "zh": "好吗",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "好吗",
+      "行吗",
+      "可以吗"
+    ]
   },
   {
     "id": "about",
@@ -2118,7 +3263,12 @@
     "zh": "关于",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "关于",
+      "有关",
+      "对于"
+    ]
   },
   {
     "id": "sport",
@@ -2126,7 +3276,12 @@
     "zh": "运动",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "运动",
+      "体育运动",
+      "体育"
+    ]
   },
   {
     "id": "great",
@@ -2134,7 +3289,13 @@
     "zh": "极好的",
     "grade": "4A",
     "theme": "形容情感",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "极好的",
+      "太好了",
+      "很棒",
+      "真好"
+    ]
   },
   {
     "id": "quiet",
@@ -2142,7 +3303,13 @@
     "zh": "安静的",
     "grade": "4A",
     "theme": "形容情感",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "安静的",
+      "安静",
+      "静悄悄",
+      "很静"
+    ]
   },
   {
     "id": "lovely",
@@ -2150,7 +3317,12 @@
     "zh": "可爱的",
     "grade": "4A",
     "theme": "形容情感",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "可爱的",
+      "可爱",
+      "讨人喜欢"
+    ]
   },
   {
     "id": "afraid",
@@ -2158,7 +3330,13 @@
     "zh": "害怕的",
     "grade": "4A",
     "theme": "形容情感",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "害怕的",
+      "害怕",
+      "怕",
+      "很怕"
+    ]
   },
   {
     "id": "interesting",
@@ -2166,7 +3344,13 @@
     "zh": "有趣的",
     "grade": "4A",
     "theme": "形容情感",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "有趣的",
+      "好玩",
+      "有意思",
+      "有趣"
+    ]
   },
   {
     "id": "favourite",
@@ -2174,7 +3358,12 @@
     "zh": "最喜欢的",
     "grade": "4A",
     "theme": "形容情感",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "最喜欢的",
+      "最爱",
+      "最喜欢"
+    ]
   },
   {
     "id": "special",
@@ -2182,7 +3371,13 @@
     "zh": "特别的",
     "grade": "4A",
     "theme": "形容情感",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "特别的",
+      "特别",
+      "特殊",
+      "与众不同"
+    ]
   },
   {
     "id": "best",
@@ -2190,7 +3385,13 @@
     "zh": "最好的",
     "grade": "4A",
     "theme": "形容情感",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "最好的",
+      "最好",
+      "最棒",
+      "最优秀"
+    ]
   },
   {
     "id": "right",
@@ -2198,7 +3399,13 @@
     "zh": "对的",
     "grade": "4A",
     "theme": "形容情感",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "对的",
+      "对",
+      "正确",
+      "没错"
+    ]
   },
   {
     "id": "different",
@@ -2206,7 +3413,12 @@
     "zh": "不同的",
     "grade": "4A",
     "theme": "形容情感",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "不同的",
+      "不同",
+      "不一样"
+    ]
   },
   {
     "id": "other",
@@ -2214,7 +3426,13 @@
     "zh": "其他的",
     "grade": "4A",
     "theme": "形容情感",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "其他的",
+      "其他",
+      "别的",
+      "另外的"
+    ]
   },
   {
     "id": "always",
@@ -2222,7 +3440,13 @@
     "zh": "总是",
     "grade": "4A",
     "theme": "常用副词",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "总是",
+      "一直",
+      "老是",
+      "向来"
+    ]
   },
   {
     "id": "every",
@@ -2230,7 +3454,12 @@
     "zh": "每个",
     "grade": "4A",
     "theme": "常用副词",
-    "syn": "every_each"
+    "syn": "every_each",
+    "accept": [
+      "每个",
+      "每一个",
+      "每"
+    ]
   },
   {
     "id": "each",
@@ -2238,7 +3467,12 @@
     "zh": "每个",
     "grade": "4A",
     "theme": "常用副词",
-    "syn": "every_each"
+    "syn": "every_each",
+    "accept": [
+      "每个",
+      "每一个",
+      "各自"
+    ]
   },
   {
     "id": "all",
@@ -2246,7 +3480,13 @@
     "zh": "全部",
     "grade": "4A",
     "theme": "常用副词",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "全部",
+      "所有",
+      "全都",
+      "都"
+    ]
   },
   {
     "id": "often",
@@ -2254,7 +3494,13 @@
     "zh": "经常",
     "grade": "4A",
     "theme": "常用副词",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "经常",
+      "常常",
+      "时常",
+      "往往"
+    ]
   },
   {
     "id": "4a_building",
@@ -2262,7 +3508,13 @@
     "zh": "楼房",
     "grade": "4A",
     "theme": "物品场所",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "楼房",
+      "大楼",
+      "楼",
+      "大厦"
+    ]
   },
   {
     "id": "4a_hall",
@@ -2270,7 +3522,12 @@
     "zh": "大厅",
     "grade": "4A",
     "theme": "学校学习",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "大厅",
+      "礼堂",
+      "厅"
+    ]
   },
   {
     "id": "4a_sure",
@@ -2278,7 +3535,12 @@
     "zh": "当然",
     "grade": "4A",
     "theme": "常用副词",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "当然",
+      "一定",
+      "肯定"
+    ]
   },
   {
     "id": "monday",
@@ -2286,7 +3548,11 @@
     "zh": "星期一",
     "grade": "4A",
     "theme": "时间",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "星期一",
+      "周一"
+    ]
   },
   {
     "id": "tuesday",
@@ -2294,7 +3560,11 @@
     "zh": "星期二",
     "grade": "4A",
     "theme": "时间",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "星期二",
+      "周二"
+    ]
   },
   {
     "id": "wednesday",
@@ -2302,7 +3572,11 @@
     "zh": "星期三",
     "grade": "4A",
     "theme": "时间",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "星期三",
+      "周三"
+    ]
   },
   {
     "id": "thursday",
@@ -2310,7 +3584,11 @@
     "zh": "星期四",
     "grade": "4A",
     "theme": "时间",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "星期四",
+      "周四"
+    ]
   },
   {
     "id": "friday",
@@ -2318,7 +3596,12 @@
     "zh": "星期五",
     "grade": "4A",
     "theme": "时间",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "星期五",
+      "周五",
+      "礼拜五"
+    ]
   },
   {
     "id": "saturday",
@@ -2326,7 +3609,12 @@
     "zh": "星期六",
     "grade": "4A",
     "theme": "时间",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "星期六",
+      "周六",
+      "礼拜六"
+    ]
   },
   {
     "id": "sunday",
@@ -2334,7 +3622,14 @@
     "zh": "星期日",
     "grade": "4A",
     "theme": "时间",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "星期日",
+      "星期天",
+      "周日",
+      "周天",
+      "礼拜天"
+    ]
   },
   {
     "id": "4a_three",
@@ -2342,7 +3637,10 @@
     "zh": "三",
     "grade": "4A",
     "theme": "数字",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "三"
+    ]
   },
   {
     "id": "4a_four",
@@ -2350,7 +3648,10 @@
     "zh": "四",
     "grade": "4A",
     "theme": "数字",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "四"
+    ]
   },
   {
     "id": "4a_five",
@@ -2358,7 +3659,10 @@
     "zh": "五",
     "grade": "4A",
     "theme": "数字",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "五"
+    ]
   },
   {
     "id": "4a_six",
@@ -2366,7 +3670,10 @@
     "zh": "六",
     "grade": "4A",
     "theme": "数字",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "六"
+    ]
   },
   {
     "id": "4a_seven",
@@ -2374,7 +3681,10 @@
     "zh": "七",
     "grade": "4A",
     "theme": "数字",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "七"
+    ]
   },
   {
     "id": "4a_eight",
@@ -2382,7 +3692,10 @@
     "zh": "八",
     "grade": "4A",
     "theme": "数字",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "八"
+    ]
   },
   {
     "id": "4a_nine",
@@ -2390,7 +3703,10 @@
     "zh": "九",
     "grade": "4A",
     "theme": "数字",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "九"
+    ]
   },
   {
     "id": "writer",
@@ -2398,7 +3714,11 @@
     "zh": "作家",
     "grade": "4A",
     "theme": "人物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "作家",
+      "作者"
+    ]
   },
   {
     "id": "painter",
@@ -2406,7 +3726,11 @@
     "zh": "画家",
     "grade": "4A",
     "theme": "人物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "画家",
+      "画师"
+    ]
   },
   {
     "id": "rope",
@@ -2414,7 +3738,12 @@
     "zh": "绳子",
     "grade": "4A",
     "theme": "物品场所",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "绳子",
+      "绳索",
+      "绳"
+    ]
   },
   {
     "id": "trunk",
@@ -2435,7 +3764,12 @@
     "zh": "图画",
     "grade": "4A",
     "theme": "物品场所",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "图画",
+      "图片",
+      "画儿"
+    ]
   },
   {
     "id": "shower",
@@ -2443,7 +3777,12 @@
     "zh": "淋浴",
     "grade": "4A",
     "theme": "物品场所",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "淋浴",
+      "冲澡",
+      "洗澡"
+    ]
   },
   {
     "id": "hometown",
@@ -2451,7 +3790,12 @@
     "zh": "家乡",
     "grade": "4A",
     "theme": "物品场所",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "家乡",
+      "故乡",
+      "老家"
+    ]
   },
   {
     "id": "share",
@@ -2459,7 +3803,12 @@
     "zh": "分享",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "分享",
+      "共享",
+      "共用"
+    ]
   },
   {
     "id": "cheer",
@@ -2467,7 +3816,12 @@
     "zh": "欢呼",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "欢呼",
+      "喝彩",
+      "叫好"
+    ]
   },
   {
     "id": "show",
@@ -2475,7 +3829,13 @@
     "zh": "展示",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "展示",
+      "出示",
+      "显示",
+      "给看"
+    ]
   },
   {
     "id": "turn",
@@ -2483,7 +3843,12 @@
     "zh": "转动",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "转动",
+      "转",
+      "旋转"
+    ]
   },
   {
     "id": "did",
@@ -2491,7 +3856,12 @@
     "zh": "做",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "做",
+      "干",
+      "办"
+    ]
   },
   {
     "id": "excite",
@@ -2499,7 +3869,12 @@
     "zh": "使兴奋",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "使兴奋",
+      "让兴奋",
+      "使激动"
+    ]
   },
   {
     "id": "say",
@@ -2507,7 +3882,12 @@
     "zh": "说",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "说",
+      "讲",
+      "说道"
+    ]
   },
   {
     "id": "give",
@@ -2515,7 +3895,11 @@
     "zh": "给",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "给",
+      "给予"
+    ]
   },
   {
     "id": "pull",
@@ -2523,7 +3907,13 @@
     "zh": "拉",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "拉",
+      "拖",
+      "拽",
+      "扯"
+    ]
   },
   {
     "id": "catch",
@@ -2531,7 +3921,13 @@
     "zh": "抓住",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "抓住",
+      "抓",
+      "捉住",
+      "接住"
+    ]
   },
   {
     "id": "come_on",
@@ -2539,7 +3935,12 @@
     "zh": "加油",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "加油",
+      "加把劲",
+      "努力"
+    ]
   },
   {
     "id": "each_other",
@@ -2547,7 +3948,12 @@
     "zh": "互相",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "互相",
+      "相互",
+      "彼此"
+    ]
   },
   {
     "id": "live",
@@ -2555,7 +3961,12 @@
     "zh": "居住",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "居住",
+      "住",
+      "住在"
+    ]
   },
   {
     "id": "little",
@@ -2563,7 +3974,12 @@
     "zh": "小的",
     "grade": "4A",
     "theme": "形容情感",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "小的",
+      "小",
+      "微小"
+    ]
   },
   {
     "id": "hard",
@@ -2571,7 +3987,12 @@
     "zh": "难的",
     "grade": "4A",
     "theme": "形容情感",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "难的",
+      "难",
+      "困难"
+    ]
   },
   {
     "id": "over",
@@ -2579,7 +4000,12 @@
     "zh": "结束",
     "grade": "4A",
     "theme": "形容情感",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "结束",
+      "完了",
+      "完毕"
+    ]
   },
   {
     "id": "warmer",
@@ -2587,7 +4013,12 @@
     "zh": "更暖的",
     "grade": "4A",
     "theme": "形容情感",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "更暖的",
+      "更暖和",
+      "较暖的"
+    ]
   },
   {
     "id": "colder",
@@ -2595,7 +4026,12 @@
     "zh": "更冷的",
     "grade": "4A",
     "theme": "形容情感",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "更冷的",
+      "更寒冷",
+      "较冷的"
+    ]
   },
   {
     "id": "difficult",
@@ -2603,7 +4039,12 @@
     "zh": "困难的",
     "grade": "4A",
     "theme": "形容情感",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "困难的",
+      "难",
+      "难的"
+    ]
   },
   {
     "id": "grey",
@@ -2611,7 +4052,12 @@
     "zh": "灰色的",
     "grade": "4A",
     "theme": "形容情感",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "灰色的",
+      "灰色",
+      "灰"
+    ]
   },
   {
     "id": "light",
@@ -2619,7 +4065,11 @@
     "zh": "灯",
     "grade": "4A",
     "theme": "物品场所",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "灯",
+      "电灯"
+    ]
   },
   {
     "id": "thick",
@@ -2627,7 +4077,11 @@
     "zh": "厚的",
     "grade": "4A",
     "theme": "形容情感",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "厚的",
+      "厚"
+    ]
   },
   {
     "id": "kind",
@@ -2635,7 +4089,13 @@
     "zh": "善良的",
     "grade": "4A",
     "theme": "形容情感",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "善良的",
+      "善良",
+      "好心",
+      "和善"
+    ]
   },
   {
     "id": "where",
@@ -2643,7 +4103,12 @@
     "zh": "哪里",
     "grade": "4A",
     "theme": "常用副词",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "哪里",
+      "哪儿",
+      "什么地方"
+    ]
   },
   {
     "id": "how",
@@ -2651,7 +4116,12 @@
     "zh": "怎么",
     "grade": "4A",
     "theme": "常用副词",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "怎么",
+      "怎样",
+      "如何"
+    ]
   },
   {
     "id": "from",
@@ -2659,7 +4129,12 @@
     "zh": "从",
     "grade": "4A",
     "theme": "常用副词",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "从",
+      "自",
+      "由"
+    ]
   },
   {
     "id": "near",
@@ -2667,7 +4142,12 @@
     "zh": "附近",
     "grade": "4A",
     "theme": "常用副词",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "附近",
+      "近",
+      "旁边"
+    ]
   },
   {
     "id": "seal",
@@ -2675,7 +4155,10 @@
     "zh": "海豹",
     "grade": "4A",
     "theme": "动物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "海豹"
+    ]
   },
   {
     "id": "tail",
@@ -2683,7 +4166,11 @@
     "zh": "尾巴",
     "grade": "4A",
     "theme": "动物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "尾巴",
+      "尾"
+    ]
   },
   {
     "id": "fur",
@@ -2691,7 +4178,12 @@
     "zh": "毛",
     "grade": "4A",
     "theme": "动物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "毛",
+      "毛发",
+      "皮毛"
+    ]
   },
   {
     "id": "date",
@@ -2699,7 +4191,11 @@
     "zh": "日期",
     "grade": "4B",
     "theme": "时间生活",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "日期",
+      "日子"
+    ]
   },
   {
     "id": "time",
@@ -2707,7 +4203,12 @@
     "zh": "时间",
     "grade": "4B",
     "theme": "时间生活",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "时间",
+      "时候",
+      "时刻"
+    ]
   },
   {
     "id": "4b_live",
@@ -2715,7 +4216,12 @@
     "zh": "居住",
     "grade": "4B",
     "theme": "时间生活",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "居住",
+      "住",
+      "住在"
+    ]
   },
   {
     "id": "life",
@@ -2723,7 +4229,11 @@
     "zh": "生活",
     "grade": "4B",
     "theme": "时间生活",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "生活",
+      "日子"
+    ]
   },
   {
     "id": "activities",
@@ -2731,7 +4241,10 @@
     "zh": "活动",
     "grade": "4B",
     "theme": "活动事件",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "活动"
+    ]
   },
   {
     "id": "climb",
@@ -2739,7 +4252,12 @@
     "zh": "爬",
     "grade": "4B",
     "theme": "活动事件",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "爬",
+      "攀登",
+      "攀爬"
+    ]
   },
   {
     "id": "invitation",
@@ -2747,7 +4265,10 @@
     "zh": "邀请",
     "grade": "4B",
     "theme": "活动事件",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "邀请"
+    ]
   },
   {
     "id": "4b_party",
@@ -2755,7 +4276,12 @@
     "zh": "聚会",
     "grade": "4B",
     "theme": "活动事件",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "聚会",
+      "派对",
+      "联欢"
+    ]
   },
   {
     "id": "tradition",
@@ -2763,7 +4289,11 @@
     "zh": "传统",
     "grade": "4B",
     "theme": "活动事件",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "传统",
+      "习俗"
+    ]
   },
   {
     "id": "surprise",
@@ -2771,7 +4301,11 @@
     "zh": "惊喜",
     "grade": "4B",
     "theme": "活动事件",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "惊喜",
+      "意外"
+    ]
   },
   {
     "id": "tomato",
@@ -2779,7 +4313,11 @@
     "zh": "西红柿",
     "grade": "4B",
     "theme": "食物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "西红柿",
+      "番茄"
+    ]
   },
   {
     "id": "vegetable",
@@ -2787,7 +4325,12 @@
     "zh": "蔬菜",
     "grade": "4B",
     "theme": "食物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "蔬菜",
+      "青菜",
+      "菜"
+    ]
   },
   {
     "id": "thing",
@@ -2795,7 +4338,12 @@
     "zh": "东西",
     "grade": "4B",
     "theme": "物品",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "东西",
+      "物品",
+      "事物"
+    ]
   },
   {
     "id": "letter",
@@ -2803,7 +4351,12 @@
     "zh": "信",
     "grade": "4B",
     "theme": "物品",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "信",
+      "信件",
+      "书信"
+    ]
   },
   {
     "id": "word",
@@ -2811,7 +4364,12 @@
     "zh": "单词",
     "grade": "4B",
     "theme": "物品",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "单词",
+      "词",
+      "词语"
+    ]
   },
   {
     "id": "lots_of",
@@ -2819,7 +4377,12 @@
     "zh": "许多",
     "grade": "4B",
     "theme": "常用词",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "许多",
+      "很多",
+      "好多"
+    ]
   },
   {
     "id": "welcome",
@@ -2827,7 +4390,10 @@
     "zh": "欢迎",
     "grade": "4B",
     "theme": "常用词",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "欢迎"
+    ]
   },
   {
     "id": "dear",
@@ -2835,7 +4401,10 @@
     "zh": "亲爱的",
     "grade": "4B",
     "theme": "常用词",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "亲爱的"
+    ]
   },
   {
     "id": "why",
@@ -2843,7 +4412,11 @@
     "zh": "为什么",
     "grade": "4B",
     "theme": "常用词",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "为什么",
+      "为何"
+    ]
   },
   {
     "id": "4b_from",
@@ -2851,7 +4424,12 @@
     "zh": "从",
     "grade": "4B",
     "theme": "常用词",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "从",
+      "自",
+      "由"
+    ]
   },
   {
     "id": "polar",
@@ -2859,7 +4437,11 @@
     "zh": "极地的",
     "grade": "4B",
     "theme": "地理",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "极地的",
+      "极地"
+    ]
   },
   {
     "id": "pole",
@@ -2867,7 +4449,11 @@
     "zh": "极点",
     "grade": "4B",
     "theme": "地理",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "极点",
+      "极"
+    ]
   },
   {
     "id": "borrow",
@@ -2878,9 +4464,7 @@
     "syn": null,
     "accept": [
       "借",
-      "借来",
-      "借用",
-      "借东西"
+      "借用"
     ]
   },
   {
@@ -2889,7 +4473,11 @@
     "zh": "百",
     "grade": "4A",
     "theme": "数字",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "百",
+      "一百"
+    ]
   },
   {
     "id": "through",
@@ -2897,7 +4485,12 @@
     "zh": "穿过",
     "grade": "4A",
     "theme": "常用副词",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "穿过",
+      "通过",
+      "经过"
+    ]
   },
   {
     "id": "full",
@@ -2905,7 +4498,12 @@
     "zh": "满的",
     "grade": "4A",
     "theme": "形容情感",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "满的",
+      "满满的",
+      "满了"
+    ]
   },
   {
     "id": "find",
@@ -2913,7 +4511,13 @@
     "zh": "找到",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "找到",
+      "找着",
+      "寻到",
+      "发现"
+    ]
   },
   {
     "id": "while",
@@ -2921,7 +4525,12 @@
     "zh": "当…时",
     "grade": "4A",
     "theme": "常用副词",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "当…时",
+      "当",
+      "在…时"
+    ]
   },
   {
     "id": "bring",
@@ -2929,7 +4538,11 @@
     "zh": "带来",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "带来",
+      "拿来"
+    ]
   },
   {
     "id": "buy",
@@ -2937,7 +4550,11 @@
     "zh": "买",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "买",
+      "购买"
+    ]
   },
   {
     "id": "empty",
@@ -2945,7 +4562,12 @@
     "zh": "空的",
     "grade": "4A",
     "theme": "形容情感",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "空的",
+      "空空的",
+      "空着"
+    ]
   },
   {
     "id": "space",
@@ -2953,7 +4575,11 @@
     "zh": "空间",
     "grade": "4A",
     "theme": "物品场所",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "空间",
+      "空地"
+    ]
   },
   {
     "id": "shelf",
@@ -2961,7 +4587,12 @@
     "zh": "书架",
     "grade": "4A",
     "theme": "物品场所",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "书架",
+      "搁架",
+      "架子"
+    ]
   },
   {
     "id": "something",
@@ -2969,7 +4600,12 @@
     "zh": "某物",
     "grade": "4A",
     "theme": "代词冠词",
-    "syn": "something_anything"
+    "syn": "something_anything",
+    "accept": [
+      "某物",
+      "某东西",
+      "某件事"
+    ]
   },
   {
     "id": "anything",
@@ -2977,7 +4613,12 @@
     "zh": "任何东西",
     "grade": "4A",
     "theme": "代词冠词",
-    "syn": "something_anything"
+    "syn": "something_anything",
+    "accept": [
+      "任何东西",
+      "任何事物",
+      "任何事"
+    ]
   },
   {
     "id": "sometimes",
@@ -2985,7 +4626,12 @@
     "zh": "有时",
     "grade": "4A",
     "theme": "常用副词",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "有时",
+      "有时候",
+      "偶尔"
+    ]
   },
   {
     "id": "own",
@@ -2993,7 +4639,12 @@
     "zh": "自己的",
     "grade": "4A",
     "theme": "形容情感",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "自己的",
+      "本人的",
+      "自身的"
+    ]
   },
   {
     "id": "way",
@@ -3001,7 +4652,13 @@
     "zh": "路",
     "grade": "4A",
     "theme": "物品场所",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "路",
+      "道路",
+      "马路",
+      "路途"
+    ]
   },
   {
     "id": "bridge",
@@ -3009,7 +4666,11 @@
     "zh": "桥",
     "grade": "4A",
     "theme": "物品场所",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "桥",
+      "桥梁"
+    ]
   },
   {
     "id": "museum",
@@ -3017,7 +4678,10 @@
     "zh": "博物馆",
     "grade": "4A",
     "theme": "物品场所",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "博物馆"
+    ]
   },
   {
     "id": "cinema",
@@ -3025,7 +4689,12 @@
     "zh": "电影院",
     "grade": "4A",
     "theme": "物品场所",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "电影院",
+      "影院",
+      "影剧院"
+    ]
   },
   {
     "id": "neighbour",
@@ -3033,7 +4702,12 @@
     "zh": "邻居",
     "grade": "4A",
     "theme": "人物",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "邻居",
+      "街坊",
+      "邻舍"
+    ]
   },
   {
     "id": "around",
@@ -3041,7 +4715,13 @@
     "zh": "周围",
     "grade": "4A",
     "theme": "常用副词",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "周围",
+      "四周",
+      "周边",
+      "附近"
+    ]
   },
   {
     "id": "battery",
@@ -3049,7 +4729,10 @@
     "zh": "电池",
     "grade": "4A",
     "theme": "物品场所",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "电池"
+    ]
   },
   {
     "id": "trip",
@@ -3057,7 +4740,13 @@
     "zh": "旅行",
     "grade": "4A",
     "theme": "活动事件",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "旅行",
+      "旅游",
+      "旅程",
+      "旅途"
+    ]
   },
   {
     "id": "visit",
@@ -3065,7 +4754,12 @@
     "zh": "参观",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "参观",
+      "游览",
+      "观光"
+    ]
   },
   {
     "id": "amazing",
@@ -3073,6 +4767,12 @@
     "zh": "令人惊奇的",
     "grade": "4A",
     "theme": "形容情感",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "令人惊奇的",
+      "惊人的",
+      "了不起的",
+      "了不起"
+    ]
   }
 ]
