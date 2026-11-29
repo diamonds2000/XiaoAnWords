@@ -9,6 +9,8 @@ final class AppSettings: ObservableObject {
     @AppStorage("gradeLevel") var gradeLevelRaw: String = GradeLevel.grade1.rawValue
     @AppStorage("soundEnabled") var soundEnabled: Bool = true
     @AppStorage("autoNext") var autoNext: Bool = false
+    /// 手打释义模式（关闭时为六选一）
+    @AppStorage("typedModeEnabled") var typedModeEnabled: Bool = false
 
     var gradeLevel: GradeLevel {
         get { GradeLevel(rawValue: gradeLevelRaw) ?? .grade1 }

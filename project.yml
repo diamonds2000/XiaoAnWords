@@ -13,6 +13,9 @@ settings:
     DEVELOPMENT_TEAM: ""
     CODE_SIGN_STYLE: Automatic
     OTHER_SWIFT_FLAGS: "-disable-sandbox"
+  configs:
+    Debug:
+      ENABLE_TESTABILITY: YES
 targets:
   XiaoAnWords:
     type: application
@@ -36,3 +39,33 @@ targets:
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
         ENABLE_PREVIEWS: YES
         SWIFT_EMIT_LOC_STRINGS: NO
+  XiaoAnWordsTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: XiaoAnWordsTests
+      - path: XiaoAnWords/Resources/words.json
+        buildPhase: resources
+    dependencies:
+      - target: XiaoAnWords
+    settings:
+      base:
+        PRODUCT_NAME: XiaoAnWordsTests
+        PRODUCT_BUNDLE_IDENTIFIER: com.xiaoan.words.tests
+        BUNDLE_LOADER: "$(TEST_HOST)"
+        GENERATE_INFOPLIST_FILE: YES
+        OTHER_SWIFT_FLAGS: "-disable-sandbox"
+schemes:
+  XiaoAnWords:
+    build:
+      targets:
+        XiaoAnWords: all
+        XiaoAnWordsTests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      gatherCoverageData: false
+      targets:
+        - XiaoAnWordsTests
