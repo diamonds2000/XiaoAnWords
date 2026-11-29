@@ -965,7 +965,13 @@
     "zh": "小汽车",
     "grade": "2A",
     "theme": "交通",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "小汽车",
+      "汽车",
+      "车子",
+      "车"
+    ]
   },
   {
     "id": "taxi",
@@ -1781,7 +1787,8 @@
     "zh": "这",
     "grade": "common",
     "theme": "代词冠词",
-    "syn": null
+    "syn": null,
+    "skipTyped": true
   },
   {
     "id": "a",
@@ -1789,7 +1796,8 @@
     "zh": "一个",
     "grade": "common",
     "theme": "代词冠词",
-    "syn": "article"
+    "syn": "article",
+    "skipTyped": true
   },
   {
     "id": "an",
@@ -1797,7 +1805,8 @@
     "zh": "一个",
     "grade": "common",
     "theme": "代词冠词",
-    "syn": "article"
+    "syn": "article",
+    "skipTyped": true
   },
   {
     "id": "day",
@@ -2413,7 +2422,12 @@
     "zh": "树干/大象鼻子",
     "grade": "4A",
     "theme": "物品场所",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "树干",
+      "大象鼻子",
+      "象鼻"
+    ]
   },
   {
     "id": "picture",
@@ -2861,7 +2875,13 @@
     "zh": "借",
     "grade": "4A",
     "theme": "动作表达",
-    "syn": null
+    "syn": null,
+    "accept": [
+      "借",
+      "借来",
+      "借用",
+      "借东西"
+    ]
   },
   {
     "id": "hundred",
