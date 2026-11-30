@@ -7,10 +7,12 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		09B6AD3A177B7DB39DB7BD5A /* VoiceInputUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CBE4301CB0DE17DE9B2B9DD /* VoiceInputUITests.swift */; };
 		0B670B562E5AF25758735538 /* AnswerJudge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 699BE9FED379F9B092370E76 /* AnswerJudge.swift */; };
 		0E41EB254C41B94AD33CE3CA /* AnswerNormalizerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD42FE36E600AB5BA28F0612 /* AnswerNormalizerTests.swift */; };
 		0EC4F07CEB474A41D0AC1FEB /* WordStats.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B1D8E355829298DB32B79CE /* WordStats.swift */; };
 		10FA1A9A36981476027C59ED /* XiaoAnWordsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5126A1720FFEC1EC30D4B7F0 /* XiaoAnWordsApp.swift */; };
+		112600F7A7EE710425BF6323 /* VoiceTranscriptTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B59A67807B6010C0A4F904F2 /* VoiceTranscriptTests.swift */; };
 		1DA98B43E562AB8DF0B956E1 /* QuizView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A74E20EF5F9241BF58162A04 /* QuizView.swift */; };
 		221DA5911F0EC55E7A4088F7 /* WordBankRegressionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFD2DEB101BB5A7A045E4250 /* WordBankRegressionTests.swift */; };
 		2ACF60AEEE6F6362C71A884D /* QuizEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B783840C965F703795C33E1 /* QuizEngine.swift */; };
@@ -23,6 +25,7 @@
 		8C00503838714806D2E7744A /* words.json in Resources */ = {isa = PBXBuildFile; fileRef = A8CD66DFA1A95CD3D4786340 /* words.json */; };
 		91DD96B3FF0C1E53D9E51EBB /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE2A5ACACF98C3AB59F4A29E /* AppSettings.swift */; };
 		9E0F9FFE0A8F2D612D895330 /* words.json in Resources */ = {isa = PBXBuildFile; fileRef = A8CD66DFA1A95CD3D4786340 /* words.json */; };
+		ADF402A5E7CBF3D7B55FA568 /* VoiceInputService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 433FDADFE2ED2F6EEFE387A6 /* VoiceInputService.swift */; };
 		BC95FD178FDF851C737839A6 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96215840C8334DF63EC8075D /* SettingsView.swift */; };
 		CB06CB5C57C3173F00EA7587 /* LearnViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60CE896366CF2D4BA0E782A6 /* LearnViewModel.swift */; };
 		CB8C76FF8E0FF7C044B89597 /* TypedAnswerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B1E127FDF584BC31B95BA76 /* TypedAnswerUITests.swift */; };
@@ -55,10 +58,12 @@
 /* Begin PBXFileReference section */
 		01925192CC1C7B95E7245DB8 /* AnswerNormalizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnswerNormalizer.swift; sourceTree = "<group>"; };
 		09B4A7181C2CB39BA73F7A99 /* XiaoAnWordsUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = XiaoAnWordsUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1CBE4301CB0DE17DE9B2B9DD /* VoiceInputUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceInputUITests.swift; sourceTree = "<group>"; };
 		2B783840C965F703795C33E1 /* QuizEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizEngine.swift; sourceTree = "<group>"; };
 		2BD5EB407E781044B497BBAF /* VerdictCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VerdictCache.swift; sourceTree = "<group>"; };
 		301F935E40328A2CCC107FB9 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
 		31061A16791BA385A2E2045F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		433FDADFE2ED2F6EEFE387A6 /* VoiceInputService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceInputService.swift; sourceTree = "<group>"; };
 		4B1E127FDF584BC31B95BA76 /* TypedAnswerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TypedAnswerUITests.swift; sourceTree = "<group>"; };
 		5126A1720FFEC1EC30D4B7F0 /* XiaoAnWordsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XiaoAnWordsApp.swift; sourceTree = "<group>"; };
 		54B6163E776682D1D0F1BF79 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
@@ -72,6 +77,7 @@
 		A8CD66DFA1A95CD3D4786340 /* words.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = words.json; sourceTree = "<group>"; };
 		AD42FE36E600AB5BA28F0612 /* AnswerNormalizerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnswerNormalizerTests.swift; sourceTree = "<group>"; };
 		AE2A5ACACF98C3AB59F4A29E /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		B59A67807B6010C0A4F904F2 /* VoiceTranscriptTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceTranscriptTests.swift; sourceTree = "<group>"; };
 		BAB2D37BA97305860E058F1F /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
 		BF171E2BDAD699271C72434D /* XiaoAnWordsTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = XiaoAnWordsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		CFD2DEB101BB5A7A045E4250 /* WordBankRegressionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordBankRegressionTests.swift; sourceTree = "<group>"; };
@@ -97,6 +103,7 @@
 			isa = PBXGroup;
 			children = (
 				4B1E127FDF584BC31B95BA76 /* TypedAnswerUITests.swift */,
+				1CBE4301CB0DE17DE9B2B9DD /* VoiceInputUITests.swift */,
 			);
 			path = XiaoAnWordsUITests;
 			sourceTree = "<group>";
@@ -124,6 +131,14 @@
 			path = Resources;
 			sourceTree = "<group>";
 		};
+		47401EECC37866CE6531672E /* Speech */ = {
+			isa = PBXGroup;
+			children = (
+				433FDADFE2ED2F6EEFE387A6 /* VoiceInputService.swift */,
+			);
+			path = Speech;
+			sourceTree = "<group>";
+		};
 		56C26571879832BCFCE2B894 = {
 			isa = PBXGroup;
 			children = (
@@ -139,6 +154,7 @@
 			children = (
 				AD42FE36E600AB5BA28F0612 /* AnswerNormalizerTests.swift */,
 				6DCFA30C6D434ECCA6C75AD1 /* TypedAnswerJudgeTests.swift */,
+				B59A67807B6010C0A4F904F2 /* VoiceTranscriptTests.swift */,
 				CFD2DEB101BB5A7A045E4250 /* WordBankRegressionTests.swift */,
 			);
 			path = XiaoAnWordsTests;
@@ -180,6 +196,7 @@
 			children = (
 				2B783840C965F703795C33E1 /* QuizEngine.swift */,
 				D904EFF24624308D35F29188 /* WordBank.swift */,
+				47401EECC37866CE6531672E /* Speech */,
 				AECDDC05D7B2CF03254E3016 /* TypedAnswer */,
 			);
 			path = Services;
@@ -350,6 +367,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				CB8C76FF8E0FF7C044B89597 /* TypedAnswerUITests.swift in Sources */,
+				09B6AD3A177B7DB39DB7BD5A /* VoiceInputUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -371,6 +389,7 @@
 				BC95FD178FDF851C737839A6 /* SettingsView.swift in Sources */,
 				D5ECA50A249BC7BA6F4A4802 /* Theme.swift in Sources */,
 				EA2ADCB735D53195C4FCBF41 /* VerdictCache.swift in Sources */,
+				ADF402A5E7CBF3D7B55FA568 /* VoiceInputService.swift in Sources */,
 				379BA28F0B0221E5821208B1 /* Word.swift in Sources */,
 				4E03974352FEEDB64B3C9AC5 /* WordBank.swift in Sources */,
 				0EC4F07CEB474A41D0AC1FEB /* WordStats.swift in Sources */,
@@ -384,6 +403,7 @@
 			files = (
 				0E41EB254C41B94AD33CE3CA /* AnswerNormalizerTests.swift in Sources */,
 				4B9E354E3B9B9C6722AAFBD1 /* TypedAnswerJudgeTests.swift in Sources */,
+				112600F7A7EE710425BF6323 /* VoiceTranscriptTests.swift in Sources */,
 				221DA5911F0EC55E7A4088F7 /* WordBankRegressionTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -442,6 +462,8 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "小安背单词";
 				INFOPLIST_KEY_LSRequiresIPhoneOS = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "语音输入需要麦克风，把你说出的中文答案转成文字。";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "语音输入需要语音识别，把你说的话转成文字填进答案框。";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -500,6 +522,8 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "小安背单词";
 				INFOPLIST_KEY_LSRequiresIPhoneOS = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "语音输入需要麦克风，把你说出的中文答案转成文字。";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "语音输入需要语音识别，把你说的话转成文字填进答案框。";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
