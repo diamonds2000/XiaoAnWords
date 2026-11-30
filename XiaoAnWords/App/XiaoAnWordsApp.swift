@@ -7,6 +7,6 @@ struct XiaoAnWordsApp: App {
         WindowGroup {
             RootView()
         }
-        .modelContainer(for: WordStats.self)
+        .modelContainer(for: [WordStats.self, VerdictRecord.self])
     }
 }

@@ -13,6 +13,9 @@ settings:
     DEVELOPMENT_TEAM: ""
     CODE_SIGN_STYLE: Automatic
     OTHER_SWIFT_FLAGS: "-disable-sandbox"
+  configs:
+    Debug:
+      ENABLE_TESTABILITY: YES
 targets:
   XiaoAnWords:
     type: application
@@ -32,7 +35,57 @@ targets:
         INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown"
         INFOPLIST_KEY_CFBundleDisplayName: 小安背单词
         INFOPLIST_KEY_LSRequiresIPhoneOS: YES
+        INFOPLIST_KEY_NSMicrophoneUsageDescription: 语音输入需要麦克风，把你说出的中文答案转成文字。
+        INFOPLIST_KEY_NSSpeechRecognitionUsageDescription: 语音输入需要语音识别，把你说的话转成文字填进答案框。
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
         ENABLE_PREVIEWS: YES
         SWIFT_EMIT_LOC_STRINGS: NO
+  XiaoAnWordsTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: XiaoAnWordsTests
+      - path: XiaoAnWords/Resources/words.json
+        buildPhase: resources
+    dependencies:
+      - target: XiaoAnWords
+    settings:
+      base:
+        PRODUCT_NAME: XiaoAnWordsTests
+        PRODUCT_BUNDLE_IDENTIFIER: com.xiaoan.words.tests
+        BUNDLE_LOADER: "$(TEST_HOST)"
+        GENERATE_INFOPLIST_FILE: YES
+        OTHER_SWIFT_FLAGS: "-disable-sandbox"
+  XiaoAnWordsUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: XiaoAnWordsUITests
+      - path: XiaoAnWords/Resources/words.json
+        buildPhase: resources
+    dependencies:
+      - target: XiaoAnWords
+    settings:
+      base:
+        PRODUCT_NAME: XiaoAnWordsUITests
+        PRODUCT_BUNDLE_IDENTIFIER: com.xiaoan.words.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        OTHER_SWIFT_FLAGS: "-disable-sandbox"
+schemes:
+  XiaoAnWords:
+    build:
+      targets:
+        XiaoAnWords: all
+        XiaoAnWordsTests: [test]
+        XiaoAnWordsUITests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      gatherCoverageData: false
+      targets:
+        - XiaoAnWordsTests
+        - XiaoAnWordsUITests

@@ -10,6 +10,19 @@ struct Word: Codable, Identifiable, Hashable {
     let theme: String
     /// 同义组：同组词意思相同，不会互为干扰项（如 a/an、cannot/can't）
     let syn: String?
+    /// 手打模式下可接受的写法（含标准释义）。缺省时回退为 zh 拆分
+    let accept: [String]?
+    /// 手打模式下跳过该词（目前仅冠词 a/an/the）
+    let skipTyped: Bool?
+
+    /// 可接受写法；数据缺失时回退为标准释义（含 "/" 时按义项拆分）
+    var acceptedAnswers: [String] {
+        if let accept, !accept.isEmpty { return accept }
+        return zh.split(separator: "/").map(String.init)
+    }
+
+    /// 手打模式是否跳过
+    var isTypedSkipped: Bool { skipTyped ?? false }
 
     /// 年级层级：1=一年级, 2=二年级, 3=三年级, 4=四年级；common 归入所有层级
     var level: Int {
