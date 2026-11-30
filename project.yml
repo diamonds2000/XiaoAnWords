@@ -56,12 +56,29 @@ targets:
         BUNDLE_LOADER: "$(TEST_HOST)"
         GENERATE_INFOPLIST_FILE: YES
         OTHER_SWIFT_FLAGS: "-disable-sandbox"
+  XiaoAnWordsUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: XiaoAnWordsUITests
+      - path: XiaoAnWords/Resources/words.json
+        buildPhase: resources
+    dependencies:
+      - target: XiaoAnWords
+    settings:
+      base:
+        PRODUCT_NAME: XiaoAnWordsUITests
+        PRODUCT_BUNDLE_IDENTIFIER: com.xiaoan.words.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        OTHER_SWIFT_FLAGS: "-disable-sandbox"
 schemes:
   XiaoAnWords:
     build:
       targets:
         XiaoAnWords: all
         XiaoAnWordsTests: [test]
+        XiaoAnWordsUITests: [test]
     run:
       config: Debug
     test:
@@ -69,3 +86,4 @@ schemes:
       gatherCoverageData: false
       targets:
         - XiaoAnWordsTests
+        - XiaoAnWordsUITests

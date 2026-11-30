@@ -25,8 +25,10 @@
 		9E0F9FFE0A8F2D612D895330 /* words.json in Resources */ = {isa = PBXBuildFile; fileRef = A8CD66DFA1A95CD3D4786340 /* words.json */; };
 		BC95FD178FDF851C737839A6 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96215840C8334DF63EC8075D /* SettingsView.swift */; };
 		CB06CB5C57C3173F00EA7587 /* LearnViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60CE896366CF2D4BA0E782A6 /* LearnViewModel.swift */; };
+		CB8C76FF8E0FF7C044B89597 /* TypedAnswerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B1E127FDF584BC31B95BA76 /* TypedAnswerUITests.swift */; };
 		D5ECA50A249BC7BA6F4A4802 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAB2D37BA97305860E058F1F /* Theme.swift */; };
 		DF29F87EA935F27DDC373A1A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 31061A16791BA385A2E2045F /* Assets.xcassets */; };
+		E0573D46955722BE8BE041FF /* words.json in Resources */ = {isa = PBXBuildFile; fileRef = A8CD66DFA1A95CD3D4786340 /* words.json */; };
 		E6FFB3491CE136ADACB16A53 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54B6163E776682D1D0F1BF79 /* HomeView.swift */; };
 		EA2ADCB735D53195C4FCBF41 /* VerdictCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BD5EB407E781044B497BBAF /* VerdictCache.swift */; };
 		F3BEEF0F7AB64314BDAAFA90 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDA7158E3BA0192307D87332 /* RootView.swift */; };
@@ -41,14 +43,23 @@
 			remoteGlobalIDString = E0532C1131084C138404523B;
 			remoteInfo = XiaoAnWords;
 		};
+		7DCD210E37AEAEB02787C2C9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B13B0C79AC1490A54FD3C279 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E0532C1131084C138404523B;
+			remoteInfo = XiaoAnWords;
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		01925192CC1C7B95E7245DB8 /* AnswerNormalizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnswerNormalizer.swift; sourceTree = "<group>"; };
+		09B4A7181C2CB39BA73F7A99 /* XiaoAnWordsUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = XiaoAnWordsUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		2B783840C965F703795C33E1 /* QuizEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizEngine.swift; sourceTree = "<group>"; };
 		2BD5EB407E781044B497BBAF /* VerdictCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VerdictCache.swift; sourceTree = "<group>"; };
 		301F935E40328A2CCC107FB9 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
 		31061A16791BA385A2E2045F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4B1E127FDF584BC31B95BA76 /* TypedAnswerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TypedAnswerUITests.swift; sourceTree = "<group>"; };
 		5126A1720FFEC1EC30D4B7F0 /* XiaoAnWordsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XiaoAnWordsApp.swift; sourceTree = "<group>"; };
 		54B6163E776682D1D0F1BF79 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
 		60CE896366CF2D4BA0E782A6 /* LearnViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearnViewModel.swift; sourceTree = "<group>"; };
@@ -77,8 +88,17 @@
 			children = (
 				E610262A2478D3E84784C567 /* XiaoAnWords.app */,
 				BF171E2BDAD699271C72434D /* XiaoAnWordsTests.xctest */,
+				09B4A7181C2CB39BA73F7A99 /* XiaoAnWordsUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		12D3A2B6F7B0534C4365A142 /* XiaoAnWordsUITests */ = {
+			isa = PBXGroup;
+			children = (
+				4B1E127FDF584BC31B95BA76 /* TypedAnswerUITests.swift */,
+			);
+			path = XiaoAnWordsUITests;
 			sourceTree = "<group>";
 		};
 		2E82AA76097CEF8D7B8C6A29 /* XiaoAnWords */ = {
@@ -109,6 +129,7 @@
 			children = (
 				2E82AA76097CEF8D7B8C6A29 /* XiaoAnWords */,
 				58F99DA0EBFD651EB8BE53B9 /* XiaoAnWordsTests */,
+				12D3A2B6F7B0534C4365A142 /* XiaoAnWordsUITests */,
 				001A5E664754091EB9DCFC15 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -213,6 +234,25 @@
 			productReference = BF171E2BDAD699271C72434D /* XiaoAnWordsTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
+		A0D122F40493654FBFC77FF3 /* XiaoAnWordsUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4D6B8602D30A6CF89D742DC0 /* Build configuration list for PBXNativeTarget "XiaoAnWordsUITests" */;
+			buildPhases = (
+				15C3981F95E3EB2967A49D99 /* Sources */,
+				F066FA47101111EAEF500C9B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2339CD3BFD2146084885D123 /* PBXTargetDependency */,
+			);
+			name = XiaoAnWordsUITests;
+			packageProductDependencies = (
+			);
+			productName = XiaoAnWordsUITests;
+			productReference = 09B4A7181C2CB39BA73F7A99 /* XiaoAnWordsUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 		E0532C1131084C138404523B /* XiaoAnWords */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 1D859E340AC2537C45D9D055 /* Build configuration list for PBXNativeTarget "XiaoAnWords" */;
@@ -244,6 +284,11 @@
 						DevelopmentTeam = "";
 						ProvisioningStyle = Automatic;
 					};
+					A0D122F40493654FBFC77FF3 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+						TestTargetID = E0532C1131084C138404523B;
+					};
 					E0532C1131084C138404523B = {
 						DevelopmentTeam = "";
 						ProvisioningStyle = Automatic;
@@ -266,6 +311,7 @@
 			targets = (
 				E0532C1131084C138404523B /* XiaoAnWords */,
 				392D5AE3CA0A1B0E6633E03B /* XiaoAnWordsTests */,
+				A0D122F40493654FBFC77FF3 /* XiaoAnWordsUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -288,9 +334,25 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		F066FA47101111EAEF500C9B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E0573D46955722BE8BE041FF /* words.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		15C3981F95E3EB2967A49D99 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CB8C76FF8E0FF7C044B89597 /* TypedAnswerUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		43D48404EB4B11B6AE6A0EF3 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -329,6 +391,11 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		2339CD3BFD2146084885D123 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E0532C1131084C138404523B /* XiaoAnWords */;
+			targetProxy = 7DCD210E37AEAEB02787C2C9 /* PBXContainerItemProxy */;
+		};
 		29C5296C7107193749DAC867 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = E0532C1131084C138404523B /* XiaoAnWords */;
@@ -386,6 +453,30 @@
 				TARGETED_DEVICE_FAMILY = 2;
 			};
 			name = Debug;
+		};
+		6ACBEF7391D4E631198C4D4E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				OTHER_SWIFT_FLAGS = "-disable-sandbox";
+				PRODUCT_BUNDLE_IDENTIFIER = com.xiaoan.words.uitests;
+				PRODUCT_NAME = XiaoAnWordsUITests;
+				TEST_TARGET_NAME = XiaoAnWords;
+			};
+			name = Debug;
+		};
+		87F04CB5E0A8AE16F1304FFC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				OTHER_SWIFT_FLAGS = "-disable-sandbox";
+				PRODUCT_BUNDLE_IDENTIFIER = com.xiaoan.words.uitests;
+				PRODUCT_NAME = XiaoAnWordsUITests;
+				TEST_TARGET_NAME = XiaoAnWords;
+			};
+			name = Release;
 		};
 		DFB387434E9BECC57DD8AEE4 /* Release */ = {
 			isa = XCBuildConfiguration;
@@ -451,6 +542,15 @@
 			buildConfigurations = (
 				10510CBFFBC39430F3B4480A /* Debug */,
 				18916E6CD18E08835D917B5F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4D6B8602D30A6CF89D742DC0 /* Build configuration list for PBXNativeTarget "XiaoAnWordsUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6ACBEF7391D4E631198C4D4E /* Debug */,
+				87F04CB5E0A8AE16F1304FFC /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;

@@ -37,11 +37,17 @@ struct HomeView: View {
         }
         .preferredColorScheme(.light)
         .task {
-            // 调试/演示：--demo-grade <1-4> 选年级；--demo-quiz 直接进入一轮答题
+            // 调试/演示：--demo-grade <1-4> 选年级；--demo-typed 手打模式；--demo-quiz 直接进入答题
             let args = ProcessInfo.processInfo.arguments
             if let i = args.firstIndex(of: "--demo-grade"), i + 1 < args.count,
                let lv = Int(args[i + 1]) {
                 settings.gradeLevel = GradeLevel.allCases.first { $0.level == lv } ?? .grade1
+            }
+            if args.contains("--demo-typed") {
+                settings.typedModeEnabled = true
+            }
+            if args.contains("--demo-settings") {
+                showSettings = true
             }
             if phase == .home, args.contains("--demo-quiz") {
                 start(wrongOnly: false)
@@ -162,17 +168,45 @@ struct HomeView: View {
     // MARK: - 流程控制
     private func start(wrongOnly: Bool) {
         wrongOnlyMode = wrongOnly
+        let mode: AnswerMode = settings.typedModeEnabled ? .typed : .choice
         let qs = SessionBuilder.build(level: settings.gradeLevel.level,
                                       count: settings.wordCount,
                                       wrongOnly: wrongOnly,
-                                      modelContext: modelContext)
+                                      modelContext: modelContext,
+                                      skipArticles: mode == .typed)
         guard !qs.isEmpty else {
             showEmptyAlert = true
             return
         }
         vm = LearnViewModel(questions: qs, modelContext: modelContext,
-                            soundEnabled: settings.soundEnabled, autoNext: settings.autoNext)
+                            soundEnabled: settings.soundEnabled, autoNext: settings.autoNext,
+                            mode: mode,
+                            judge: mode == .typed ? makeJudge() : nil)
         phase = .quiz
+    }
+
+    /// 构造判定器（按当前 Key 与缓存）
+    private func makeJudge() -> TypedAnswerJudge {
+        let args = ProcessInfo.processInfo.arguments
+        let key = KeychainStore.read(account: KeychainStore.apiKeyAccount) ?? ""
+
+        // 截图/自测：用固定结果的云端桩替代真实请求
+        let cloud: CloudJudging
+        let stubbed = args.contains("--demo-cloud-wrong") || args.contains("--demo-cloud-correct")
+        if args.contains("--demo-cloud-wrong") {
+            cloud = StubCloud(result: .success(false))
+        } else if args.contains("--demo-cloud-correct") {
+            cloud = StubCloud(result: .success(true))
+        } else {
+            cloud = DeepSeekClient(apiKey: key)
+        }
+
+        return TypedAnswerJudge(
+            words: WordBank.all,
+            cache: SwiftDataVerdictCache(context: modelContext),
+            cloud: cloud,
+            hasAPIKey: { stubbed || KeychainStore.hasAPIKey }
+        )
     }
 
     private func backHome() {

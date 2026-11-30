@@ -35,6 +35,20 @@
                ReferencedContainer = "container:XiaoAnWords.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "NO"
+            buildForProfiling = "NO"
+            buildForArchiving = "NO"
+            buildForAnalyzing = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "A0D122F40493654FBFC77FF3"
+               BuildableName = "XiaoAnWordsUITests.xctest"
+               BlueprintName = "XiaoAnWordsUITests"
+               ReferencedContainer = "container:XiaoAnWords.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
       </BuildActionEntries>
    </BuildAction>
    <TestAction
@@ -61,6 +75,17 @@
                BlueprintIdentifier = "392D5AE3CA0A1B0E6633E03B"
                BuildableName = "XiaoAnWordsTests.xctest"
                BlueprintName = "XiaoAnWordsTests"
+               ReferencedContainer = "container:XiaoAnWords.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "A0D122F40493654FBFC77FF3"
+               BuildableName = "XiaoAnWordsUITests.xctest"
+               BlueprintName = "XiaoAnWordsUITests"
                ReferencedContainer = "container:XiaoAnWords.xcodeproj">
             </BuildableReference>
          </TestableReference>

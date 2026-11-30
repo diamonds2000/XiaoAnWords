@@ -68,6 +68,13 @@ enum CloudJudgeError: Error {
     case unavailable
 }
 
+/// 固定结果的云端桩：仅用于截图/自测，配合 `--demo-cloud-*` 启动参数
+final class StubCloud: CloudJudging {
+    private let result: Result<Bool, Error>
+    init(result: Result<Bool, Error>) { self.result = result }
+    func judge(word: Word, answer: String) async throws -> Bool { try result.get() }
+}
+
 // MARK: - 主判定器
 
 /// 手打释义判定：accept 精确命中 → 归一化命中 → 本地缓存 → 云端兜底

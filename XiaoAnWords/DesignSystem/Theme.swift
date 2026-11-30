@@ -10,6 +10,8 @@ enum Theme {
     // 柔和红/绿（正误反馈）
     static let correct = Color(red: 0.45, green: 0.78, blue: 0.52)
     static let wrong = Color(red: 0.92, green: 0.55, blue: 0.55)
+    // 提示橙（「再想想」/ 配置告警）
+    static let warn = Color(red: 0.94, green: 0.70, blue: 0.32)
     // 背景与卡片
     static let bg = Color(red: 0.97, green: 0.99, blue: 0.98)
     static let card = Color.white
