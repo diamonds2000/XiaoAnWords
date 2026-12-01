@@ -143,8 +143,8 @@ final class VoiceInputUITests: XCTestCase {
         XCTAssertTrue(mic.isEnabled, "新题应能继续语音输入")
     }
 
-    /// 纯键盘作答的用户，切题后仍自动聚焦（原有体验不能被改坏）
-    func testNextQuestionKeepsKeyboardForTypingUser() throws {
+    /// 键盘作答的用户，切题后同样不自动聚焦：默认以语音为主，键盘只在主动点击时出现
+    func testNextQuestionDoesNotShowKeyboardAfterTypingAnswer() throws {
         launch(["--demo-typed", "--demo-quiz", "--demo-cloud-correct"])
 
         let field = app.textFields.firstMatch
@@ -161,8 +161,8 @@ final class VoiceInputUITests: XCTestCase {
         XCTAssertTrue(next.waitForExistence(timeout: 5))
         next.tap()
 
-        XCTAssertTrue(waitUntil(timeout: 3) { self.app.keyboards.firstMatch.exists },
-                      "键盘作答后切题应继续保持输入焦点")
+        XCTAssertFalse(waitUntil(timeout: 2.5) { self.app.keyboards.firstMatch.exists },
+                       "切题不应自动弹键盘")
     }
 
     // MARK: - 工具
