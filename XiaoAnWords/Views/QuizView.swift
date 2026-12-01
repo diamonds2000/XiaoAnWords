@@ -10,6 +10,8 @@ struct QuizView: View {
     @StateObject private var voice = VoiceInputService()
     @State private var showVoiceAlert = false
     @State private var voiceAlertMessage = ""
+    /// 用过语音输入后，本场切题就不再自动抢焦点（免得键盘盖住屏幕）
+    @State private var voicePreferred = false
 
     var body: some View {
         VStack(spacing: 0) {
@@ -25,9 +27,10 @@ struct QuizView: View {
             if finished { onFinished() }
         }
         .onChange(of: vm.index) { _, _ in
-            // 切题：丢掉上一题残留的语音状态，再保持输入焦点，孩子不必每題都点一次输入框
+            // 切题：丢掉上一题残留的语音状态
             voice.reset()
-            if vm.mode == .typed { inputFocused = true }
+            // 走语音流程的人不该被键盘挡住；用键盘作答的仍自动聚焦，省一次点击
+            if vm.mode == .typed { inputFocused = !voicePreferred }
         }
         .onChange(of: voice.transcript) { _, _ in
             // 边听边回填，识别到哪写到哪
@@ -193,7 +196,9 @@ struct QuizView: View {
             }
         }()
 
-        return ZStack(alignment: .trailing) {
+        // 用 HStack 而不是把按钮叠在 TextField 上：TextField 是 UIKit 包装视图，
+        // 叠放时会抢走点击，导致麦克风按钮偶发点不动
+        return HStack(spacing: 0) {
             TextField("输入中文意思", text: $vm.typedText)
                 .font(.system(size: 30, weight: .semibold, design: .rounded))
                 .multilineTextAlignment(.center)
@@ -205,11 +210,12 @@ struct QuizView: View {
                 .focused($inputFocused)
                 .onSubmit { Task { await submit() } }
                 .disabled(vm.isAnswered || vm.isJudging)
-                // 左右留出同样的宽度给麦克风按钮，文字仍然是居中的
-                .padding(.horizontal, 74)
+                // 左边留出与右侧按钮区等宽的空间，文字仍然是居中
+                .padding(.leading, 68)
                 .padding(.vertical, 22)
 
             micButton
+                .padding(.leading, 8)
                 .padding(.trailing, 14)
         }
         .frame(maxWidth: 560)
@@ -269,6 +275,8 @@ struct QuizView: View {
             voice.stop()
             return
         }
+        // 点过麦克风就认定这一场走语音：后续切题不再自动弹键盘
+        voicePreferred = true
         // 录音前收起键盘：屏幕干净，反馈文字也不用跟键盘抢位置
         inputFocused = false
         await voice.start(baseText: vm.typedText)
@@ -379,7 +387,8 @@ struct QuizView: View {
             // 轻微抖动，提示再看一眼
             showRetryShake = true
             DispatchQueue.main.asyncAfter(deadline: .now() + 0.12) { showRetryShake = false }
-            inputFocused = true
+            // 语音用户直接再说一次就好，不必弹键盘
+            if !voicePreferred { inputFocused = true }
         }
     }
 

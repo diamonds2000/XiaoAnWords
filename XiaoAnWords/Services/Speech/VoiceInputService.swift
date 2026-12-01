@@ -88,6 +88,9 @@ final class VoiceInputService: ObservableObject {
             try startEngine(recognizer: recognizer)
             state = .listening
             startSilenceWatcher()
+        } catch let error as VoiceInputError {
+            stopEngine()
+            state = .failed(reason: error.errorDescription ?? "无法开始录音。")
         } catch {
             stopEngine()
             state = .failed(reason: "无法开始录音：\(error.localizedDescription)")
@@ -133,6 +136,13 @@ final class VoiceInputService: ObservableObject {
         // measurement 关闭系统音效处理，识别更准；duckOthers 避免影响背景音
         try session.setCategory(.playAndRecord, mode: .measurement, options: [.duckOthers, .defaultToSpeaker])
         try session.setActive(true, options: .notifyOthersOnDeactivation)
+
+        // 没有输入设备时访问 engine.inputNode 会直接 abort（SIGABRT，抛不出错误），
+        // 必须先确认设备可用。模拟器未接麦克风时就会命中。
+        guard session.isInputAvailable else {
+            try? session.setActive(false, options: .notifyOthersOnDeactivation)
+            throw VoiceInputError.noInputDevice
+        }
 
         let engine = AVAudioEngine()
         let req = SFSpeechAudioBufferRecognitionRequest()
@@ -238,6 +248,19 @@ final class VoiceInputService: ObservableObject {
             // 截图用：停在「正在听」的状态，不自动收尾
             if ProcessInfo.processInfo.arguments.contains("--demo-voice-hold") { return }
             self.stop()
+        }
+    }
+}
+
+// MARK: - 错误
+
+enum VoiceInputError: LocalizedError {
+    case noInputDevice
+
+    var errorDescription: String? {
+        switch self {
+        case .noInputDevice:
+            return "没有找到可用的麦克风。"
         }
     }
 }
