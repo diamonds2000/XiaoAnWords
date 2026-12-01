@@ -40,6 +40,23 @@ enum AnswerNormalizer {
                 queue.append(candidate)
             }
         }
+
+        // 数字写法互换：「十二」↔「12」。
+        // 语音识别常把中文数字转成阿拉伯数字，而 accept 里存的是中文写法。
+        if let number = NumeralConverter.toArabic(base) {
+            let arabic = String(number)
+            if !seen.contains(arabic) {
+                seen.insert(arabic)
+                out.append(arabic)
+            }
+        }
+        if let number = Int(base),
+           let chinese = NumeralConverter.toChinese(number),
+           !seen.contains(chinese) {
+            seen.insert(chinese)
+            out.append(chinese)
+        }
+
         return out
     }
 
