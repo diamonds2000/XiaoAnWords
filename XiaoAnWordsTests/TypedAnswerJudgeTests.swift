@@ -75,6 +75,47 @@ final class TypedAnswerJudgeTests: XCTestCase {
         XCTAssertTrue(verdict.correct)
     }
 
+    // MARK: - 数字写法
+
+    /// 语音识别常把「十二」转写成「12」，不能被判错
+    func testArabicDigitsMatchChineseNumeral() async {
+        let twelve = words.first { $0.en == "twelve" }
+        XCTAssertNotNil(twelve, "词库缺少 twelve")
+        let cloud = MockCloud()
+        let judge = makeJudge(cloud: cloud)
+
+        for answer in ["12", "１２", "12.", " 12 "] {
+            let verdict = await judge.judge(word: twelve!, answer: answer)
+            XCTAssertTrue(verdict.correct, "「\(answer)」应该等于「十二」")
+            XCTAssertEqual(verdict.source, .normalized, "「\(answer)」应在本地归一化命中")
+        }
+
+        // 原样的中文写法仍走精确命中
+        let exact = await judge.judge(word: twelve!, answer: "十二")
+        XCTAssertTrue(exact.correct)
+        XCTAssertEqual(exact.source, .exact)
+
+        XCTAssertEqual(cloud.callCount, 0, "数字写法差异不该联网")
+    }
+
+    func testHundredAcceptsArabicHundred() async {
+        let hundred = words.first { $0.en == "hundred" }
+        XCTAssertNotNil(hundred)
+        let judge = makeJudge(cloud: MockCloud())
+        let verdict = await judge.judge(word: hundred!, answer: "100")
+        XCTAssertTrue(verdict.correct, "「100」应该等于「一百」")
+        XCTAssertEqual(verdict.source, .normalized, "应在本地命中，不依赖云端")
+    }
+
+    /// 反向不能乱命中：数字只对得上数字词
+    func testArabicDigitsDoNotMatchUnrelatedWord() async {
+        let cloud = MockCloud()
+        cloud.result = .success(false)
+        let judge = makeJudge(cloud: cloud)
+        let verdict = await judge.judge(word: red, answer: "12")
+        XCTAssertFalse(verdict.correct, "「12」不应等于 red 的释义")
+    }
+
     // MARK: - 不应命中的边界
 
     func testMyDoesNotAcceptWo() async {

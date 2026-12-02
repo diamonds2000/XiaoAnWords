@@ -25,9 +25,11 @@ struct QuizView: View {
             if finished { onFinished() }
         }
         .onChange(of: vm.index) { _, _ in
-            // 切题：丢掉上一题残留的语音状态，再保持输入焦点，孩子不必每題都点一次输入框
+            // 切题：丢掉上一题残留的语音状态
             voice.reset()
-            if vm.mode == .typed { inputFocused = true }
+            // 不把焦点交给输入框：本应用默认走语音，自动弹键盘会把答题区顶上去。
+            // 需要打字时点一下输入框即可。
+            if vm.mode == .typed { inputFocused = false }
         }
         .onChange(of: voice.transcript) { _, _ in
             // 边听边回填，识别到哪写到哪
@@ -193,7 +195,9 @@ struct QuizView: View {
             }
         }()
 
-        return ZStack(alignment: .trailing) {
+        // 用 HStack 而不是把按钮叠在 TextField 上：TextField 是 UIKit 包装视图，
+        // 叠放时会抢走点击，导致麦克风按钮偶发点不动
+        return HStack(spacing: 0) {
             TextField("输入中文意思", text: $vm.typedText)
                 .font(.system(size: 30, weight: .semibold, design: .rounded))
                 .multilineTextAlignment(.center)
@@ -205,11 +209,12 @@ struct QuizView: View {
                 .focused($inputFocused)
                 .onSubmit { Task { await submit() } }
                 .disabled(vm.isAnswered || vm.isJudging)
-                // 左右留出同样的宽度给麦克风按钮，文字仍然是居中的
-                .padding(.horizontal, 74)
+                // 左边留出与右侧按钮区等宽的空间，文字仍然是居中
+                .padding(.leading, 68)
                 .padding(.vertical, 22)
 
             micButton
+                .padding(.leading, 8)
                 .padding(.trailing, 14)
         }
         .frame(maxWidth: 560)
@@ -376,10 +381,9 @@ struct QuizView: View {
         let wasRetried = vm.typedRetried
         await vm.submitTyped()
         if !wasRetried, vm.typedFeedback == .retry {
-            // 轻微抖动，提示再看一眼
+            // 轻微抖动，提示再看一眼。不抢焦点：语音用户直接再说一次就好
             showRetryShake = true
             DispatchQueue.main.asyncAfter(deadline: .now() + 0.12) { showRetryShake = false }
-            inputFocused = true
         }
     }
 
