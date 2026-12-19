@@ -96,6 +96,19 @@ final class LearnViewModel: ObservableObject {
         }
     }
 
+    /// 「不知道」：直接判错并跳到下一题
+    ///
+    /// 不占「再想想」的重试机会，也不展示正确释义——点了就是不会。
+    /// 错词进 wrongRecords（结果页展示）并写入统计（「只练错题」能再练到）。
+    func markUnknown() {
+        guard !isAnswered, !isJudging, let q = current else { return }
+        isAnswered = true
+        wrongRecords.append(WrongRecord(question: q, selectedZh: "不知道"))
+        recordStats(wordId: q.word.id, correct: false)
+        playFeedback(correct: false)
+        next()
+    }
+
     func next() {
         guard isAnswered else { return }
         if index + 1 < total {

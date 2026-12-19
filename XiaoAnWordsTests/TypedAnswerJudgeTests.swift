@@ -84,16 +84,19 @@ final class TypedAnswerJudgeTests: XCTestCase {
         let cloud = MockCloud()
         let judge = makeJudge(cloud: cloud)
 
-        for answer in ["12", "１２", "12.", " 12 "] {
+        // 词库 accept 已含「12」，原样（含首尾空白）走精确命中
+        for answer in ["12", " 12 ", "十二"] {
+            let verdict = await judge.judge(word: twelve!, answer: answer)
+            XCTAssertTrue(verdict.correct, "「\(answer)」应该等于「十二」")
+            XCTAssertEqual(verdict.source, .exact, "「\(answer)」应精确命中")
+        }
+
+        // 全角 / 带标点走归一化
+        for answer in ["１２", "12."] {
             let verdict = await judge.judge(word: twelve!, answer: answer)
             XCTAssertTrue(verdict.correct, "「\(answer)」应该等于「十二」")
             XCTAssertEqual(verdict.source, .normalized, "「\(answer)」应在本地归一化命中")
         }
-
-        // 原样的中文写法仍走精确命中
-        let exact = await judge.judge(word: twelve!, answer: "十二")
-        XCTAssertTrue(exact.correct)
-        XCTAssertEqual(exact.source, .exact)
 
         XCTAssertEqual(cloud.callCount, 0, "数字写法差异不该联网")
     }
