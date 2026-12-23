@@ -67,6 +67,7 @@ struct QuizView: View {
                     .foregroundColor(Theme.inkSoft.opacity(0.6))
             }
             .buttonStyle(.plain)
+            .accessibilityIdentifier("quitQuizButton")
             VStack(alignment: .leading, spacing: 4) {
                 Text("\(vm.index + 1) / \(vm.total)")
                     .font(.system(size: 15, weight: .bold, design: .rounded))
@@ -78,8 +79,32 @@ struct QuizView: View {
             Text("\(vm.correctCount) ✓")
                 .font(.system(size: 17, weight: .bold, design: .rounded))
                 .foregroundColor(Theme.correct)
+            unknownButton
         }
         .padding(.horizontal, 28).padding(.top, 20)
+    }
+
+    /// 右上角小按钮：不会就跳过本题，算一次错
+    private var unknownButton: some View {
+        Button {
+            voice.stop()
+            vm.markUnknown()
+        } label: {
+            Text("不知道")
+                .font(.system(size: 15, weight: .semibold, design: .rounded))
+                .foregroundColor(Theme.inkSoft)
+                .frame(height: 34)
+                .padding(.horizontal, 14)
+                .background(Capsule().fill(Theme.card))
+                .overlay(Capsule().stroke(Theme.inkSoft.opacity(0.28), lineWidth: 1.5))
+                .contentShape(Capsule())
+                // 视觉上小一点，但点击区域补到 44pt
+                .padding(.vertical, 5)
+        }
+        .buttonStyle(.plain)
+        .disabled(vm.isAnswered || vm.isJudging)
+        .opacity(vm.isAnswered || vm.isJudging ? 0.35 : 1)
+        .accessibilityIdentifier("unknownButton")
     }
 
     // MARK: - 六选一

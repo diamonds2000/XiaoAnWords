@@ -48,7 +48,8 @@ final class VoiceInputUITests: XCTestCase {
     }
 
     func testVoiceButtonDisabledAfterAnswering() throws {
-        launch(["--demo-typed", "--demo-quiz", "--demo-voice"])
+        // --demo-cloud-correct：让「小汽车」必定判对，避免随机抽到别的词时落在重试态
+        launch(["--demo-typed", "--demo-quiz", "--demo-voice", "--demo-cloud-correct"])
 
         let field = app.textFields.firstMatch
         XCTAssertTrue(field.waitForExistence(timeout: 15))
