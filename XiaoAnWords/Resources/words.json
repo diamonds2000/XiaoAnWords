@@ -4928,5 +4928,770 @@
       "了不起的",
       "了不起"
     ]
+  },
+  {
+    "id": "south",
+    "en": "south",
+    "zh": "南方",
+    "grade": "4A",
+    "theme": "地理",
+    "syn": null,
+    "accept": [
+      "南方",
+      "南",
+      "南边",
+      "南面"
+    ]
+  },
+  {
+    "id": "north",
+    "en": "north",
+    "zh": "北方",
+    "grade": "4A",
+    "theme": "地理",
+    "syn": null,
+    "accept": [
+      "北方",
+      "北",
+      "北边",
+      "北面"
+    ]
+  },
+  {
+    "id": "farm",
+    "en": "farm",
+    "zh": "农场",
+    "grade": "4A",
+    "theme": "物品场所",
+    "syn": null,
+    "accept": [
+      "农场"
+    ]
+  },
+  {
+    "id": "collect",
+    "en": "collect",
+    "zh": "收集",
+    "grade": "4A",
+    "theme": "动作表达",
+    "syn": null,
+    "accept": [
+      "收集",
+      "采集",
+      "搜集"
+    ]
+  },
+  {
+    "id": "gather",
+    "en": "gather",
+    "zh": "聚集",
+    "grade": "4A",
+    "theme": "动作表达",
+    "syn": null,
+    "accept": [
+      "聚集",
+      "聚拢",
+      "集合",
+      "采集"
+    ]
+  },
+  {
+    "id": "quick",
+    "en": "quick",
+    "zh": "快的",
+    "grade": "4A",
+    "theme": "形容情感",
+    "syn": null,
+    "accept": [
+      "快的",
+      "迅速的",
+      "快速的",
+      "快",
+      "迅速"
+    ]
+  },
+  {
+    "id": "busy",
+    "en": "busy",
+    "zh": "忙的",
+    "grade": "4A",
+    "theme": "形容情感",
+    "syn": null,
+    "accept": [
+      "忙的",
+      "忙碌的",
+      "繁忙的",
+      "忙",
+      "忙碌"
+    ]
+  },
+  {
+    "id": "national",
+    "en": "national",
+    "zh": "国家的",
+    "grade": "4A",
+    "theme": "形容情感",
+    "syn": null,
+    "accept": [
+      "国家的",
+      "民族的",
+      "全国性的",
+      "国家"
+    ]
+  },
+  {
+    "id": "forest",
+    "en": "forest",
+    "zh": "森林",
+    "grade": "4A",
+    "theme": "自然",
+    "syn": null,
+    "accept": [
+      "森林",
+      "树林"
+    ]
+  },
+  {
+    "id": "gold",
+    "en": "gold",
+    "zh": "金",
+    "grade": "4A",
+    "theme": "颜色",
+    "syn": null,
+    "accept": [
+      "金",
+      "黄金",
+      "金色",
+      "金子"
+    ]
+  },
+  {
+    "id": "golden",
+    "en": "golden",
+    "zh": "金色的",
+    "grade": "4A",
+    "theme": "颜色",
+    "syn": null,
+    "accept": [
+      "金色的",
+      "金黄的",
+      "黄金的"
+    ]
+  },
+  {
+    "id": "only",
+    "en": "only",
+    "zh": "只",
+    "grade": "4A",
+    "theme": "常用副词",
+    "syn": null,
+    "accept": [
+      "只",
+      "只有",
+      "仅仅",
+      "唯一"
+    ]
+  },
+  {
+    "id": "work",
+    "en": "work",
+    "zh": "工作",
+    "grade": "4A",
+    "theme": "动作表达",
+    "syn": null,
+    "accept": [
+      "工作",
+      "干活",
+      "劳动"
+    ]
+  },
+  {
+    "id": "wonderful",
+    "en": "wonderful",
+    "zh": "精彩的",
+    "grade": "4A",
+    "theme": "形容情感",
+    "syn": null,
+    "accept": [
+      "精彩的",
+      "美妙的",
+      "太棒了",
+      "好极了",
+      "完美的"
+    ]
+  },
+  {
+    "id": "breakfast",
+    "en": "breakfast",
+    "zh": "早餐",
+    "grade": "4A",
+    "theme": "食物饮料",
+    "syn": null,
+    "accept": [
+      "早餐",
+      "早饭"
+    ]
+  },
+  {
+    "id": "menu",
+    "en": "menu",
+    "zh": "菜单",
+    "grade": "4A",
+    "theme": "食物饮料",
+    "syn": null,
+    "accept": [
+      "菜单"
+    ]
+  },
+  {
+    "id": "once",
+    "en": "once",
+    "zh": "一次",
+    "grade": "4A",
+    "theme": "常用副词",
+    "syn": null,
+    "accept": [
+      "一次",
+      "有一次",
+      "曾经"
+    ]
+  },
+  {
+    "id": "twice",
+    "en": "twice",
+    "zh": "两次",
+    "grade": "4A",
+    "theme": "常用副词",
+    "syn": null,
+    "accept": [
+      "两次",
+      "两遍"
+    ]
+  },
+  {
+    "id": "soya",
+    "en": "soya",
+    "zh": "大豆",
+    "grade": "4A",
+    "theme": "食物饮料",
+    "syn": null,
+    "accept": [
+      "大豆",
+      "黄豆",
+      "豆"
+    ]
+  },
+  {
+    "id": "video",
+    "en": "video",
+    "zh": "视频",
+    "grade": "4A",
+    "theme": "物品场所",
+    "syn": null,
+    "accept": [
+      "视频",
+      "录像",
+      "短片"
+    ]
+  },
+  {
+    "id": "sandwich",
+    "en": "sandwich",
+    "zh": "三明治",
+    "grade": "4A",
+    "theme": "食物饮料",
+    "syn": null,
+    "accept": [
+      "三明治"
+    ]
+  },
+  {
+    "id": "protein",
+    "en": "protein",
+    "zh": "蛋白质",
+    "grade": "4A",
+    "theme": "食物饮料",
+    "syn": null,
+    "accept": [
+      "蛋白质",
+      "蛋白"
+    ]
+  },
+  {
+    "id": "vitamin",
+    "en": "vitamin",
+    "zh": "维生素",
+    "grade": "4A",
+    "theme": "食物饮料",
+    "syn": null,
+    "accept": [
+      "维生素"
+    ]
+  },
+  {
+    "id": "shout",
+    "en": "shout",
+    "zh": "喊",
+    "grade": "4A",
+    "theme": "动作表达",
+    "syn": null,
+    "accept": [
+      "喊",
+      "喊叫",
+      "叫喊",
+      "大喊",
+      "呼喊"
+    ]
+  },
+  {
+    "id": "energy",
+    "en": "energy",
+    "zh": "能量",
+    "grade": "4A",
+    "theme": "食物饮料",
+    "syn": null,
+    "accept": [
+      "能量",
+      "精力",
+      "活力"
+    ]
+  },
+  {
+    "id": "kinds_of",
+    "en": "kinds of",
+    "zh": "各种各样",
+    "grade": "4A",
+    "theme": "短语",
+    "syn": null,
+    "accept": [
+      "各种各样",
+      "各种",
+      "种类"
+    ]
+  },
+  {
+    "id": "healthy",
+    "en": "healthy",
+    "zh": "健康的",
+    "grade": "4A",
+    "theme": "形容情感",
+    "syn": null,
+    "accept": [
+      "健康的",
+      "健康",
+      "有益健康"
+    ]
+  },
+  {
+    "id": "honest",
+    "en": "honest",
+    "zh": "诚实的",
+    "grade": "4A",
+    "theme": "形容情感",
+    "syn": null,
+    "accept": [
+      "诚实的",
+      "诚实",
+      "老实",
+      "正直的"
+    ]
+  },
+  {
+    "id": "keep",
+    "en": "keep",
+    "zh": "保持",
+    "grade": "4A",
+    "theme": "动作表达",
+    "syn": null,
+    "accept": [
+      "保持",
+      "保存",
+      "保留",
+      "坚持",
+      "留着"
+    ]
+  },
+  {
+    "id": "keep_ones_word",
+    "en": "keep one's word",
+    "zh": "守信用",
+    "grade": "4A",
+    "theme": "短语",
+    "syn": null,
+    "accept": [
+      "守信用",
+      "守信",
+      "遵守诺言"
+    ]
+  },
+  {
+    "id": "true",
+    "en": "true",
+    "zh": "真的",
+    "grade": "4A",
+    "theme": "形容情感",
+    "syn": null,
+    "accept": [
+      "真的",
+      "真实的",
+      "正确的",
+      "真"
+    ]
+  },
+  {
+    "id": "truth",
+    "en": "truth",
+    "zh": "真相",
+    "grade": "4A",
+    "theme": "常用词",
+    "syn": null,
+    "accept": [
+      "真相",
+      "事实",
+      "实情",
+      "真理"
+    ]
+  },
+  {
+    "id": "pot",
+    "en": "pot",
+    "zh": "锅",
+    "grade": "4A",
+    "theme": "物品场所",
+    "syn": null,
+    "accept": [
+      "锅",
+      "锅子",
+      "罐子",
+      "花盆"
+    ]
+  },
+  {
+    "id": "should",
+    "en": "should",
+    "zh": "应该",
+    "grade": "4A",
+    "theme": "常用词",
+    "syn": null,
+    "accept": [
+      "应该",
+      "应当"
+    ]
+  },
+  {
+    "id": "lie",
+    "en": "lie",
+    "zh": "躺",
+    "grade": "4A",
+    "theme": "动作表达",
+    "syn": null,
+    "accept": [
+      "躺",
+      "躺着",
+      "躺下",
+      "说谎"
+    ]
+  },
+  {
+    "id": "happen",
+    "en": "happen",
+    "zh": "发生",
+    "grade": "4A",
+    "theme": "动作表达",
+    "syn": null,
+    "accept": [
+      "发生"
+    ]
+  },
+  {
+    "id": "stop",
+    "en": "stop",
+    "zh": "停止",
+    "grade": "4A",
+    "theme": "动作表达",
+    "syn": null,
+    "accept": [
+      "停止",
+      "停下",
+      "停",
+      "止住"
+    ]
+  },
+  {
+    "id": "think",
+    "en": "think",
+    "zh": "想",
+    "grade": "4A",
+    "theme": "动作表达",
+    "syn": null,
+    "accept": [
+      "想",
+      "思考",
+      "认为",
+      "想到"
+    ]
+  },
+  {
+    "id": "seed",
+    "en": "seed",
+    "zh": "种子",
+    "grade": "4A",
+    "theme": "植物",
+    "syn": null,
+    "accept": [
+      "种子"
+    ]
+  },
+  {
+    "id": "month",
+    "en": "month",
+    "zh": "月",
+    "grade": "4A",
+    "theme": "时间",
+    "syn": null,
+    "accept": [
+      "月",
+      "月份",
+      "一个月"
+    ]
+  },
+  {
+    "id": "winner",
+    "en": "winner",
+    "zh": "获胜者",
+    "grade": "4A",
+    "theme": "人物",
+    "syn": null,
+    "accept": [
+      "获胜者",
+      "胜者",
+      "赢家",
+      "胜利者"
+    ]
+  },
+  {
+    "id": "plant",
+    "en": "plant",
+    "zh": "植物",
+    "grade": "4A",
+    "theme": "植物",
+    "syn": null,
+    "accept": [
+      "植物",
+      "种植",
+      "栽种"
+    ]
+  },
+  {
+    "id": "later",
+    "en": "later",
+    "zh": "后来",
+    "grade": "4A",
+    "theme": "常用副词",
+    "syn": null,
+    "accept": [
+      "后来",
+      "以后",
+      "之后",
+      "晚些"
+    ]
+  },
+  {
+    "id": "earlier",
+    "en": "earlier",
+    "zh": "更早",
+    "grade": "4A",
+    "theme": "常用副词",
+    "syn": null,
+    "accept": [
+      "更早",
+      "较早",
+      "早一些",
+      "早一点"
+    ]
+  },
+  {
+    "id": "boil",
+    "en": "boil",
+    "zh": "煮",
+    "grade": "4A",
+    "theme": "动作表达",
+    "syn": null,
+    "accept": [
+      "煮",
+      "煮沸",
+      "烧开",
+      "沸腾"
+    ]
+  },
+  {
+    "id": "left",
+    "en": "left",
+    "zh": "左边",
+    "grade": "4A",
+    "theme": "物品场所",
+    "syn": null,
+    "accept": [
+      "左边",
+      "左",
+      "左侧",
+      "左面"
+    ]
+  },
+  {
+    "id": "minute",
+    "en": "minute",
+    "zh": "分钟",
+    "grade": "4A",
+    "theme": "时间",
+    "syn": null,
+    "accept": [
+      "分钟",
+      "分"
+    ]
+  },
+  {
+    "id": "hour",
+    "en": "hour",
+    "zh": "小时",
+    "grade": "4A",
+    "theme": "时间",
+    "syn": null,
+    "accept": [
+      "小时",
+      "钟头",
+      "时"
+    ]
+  },
+  {
+    "id": "half",
+    "en": "half",
+    "zh": "一半",
+    "grade": "4A",
+    "theme": "常用词",
+    "syn": null,
+    "accept": [
+      "一半",
+      "半"
+    ]
+  },
+  {
+    "id": "past",
+    "en": "past",
+    "zh": "经过",
+    "grade": "4A",
+    "theme": "时间",
+    "syn": null,
+    "accept": [
+      "经过",
+      "过",
+      "过去"
+    ]
+  },
+  {
+    "id": "lunch",
+    "en": "lunch",
+    "zh": "午餐",
+    "grade": "4A",
+    "theme": "食物饮料",
+    "syn": null,
+    "accept": [
+      "午餐",
+      "午饭"
+    ]
+  },
+  {
+    "id": "dinner",
+    "en": "dinner",
+    "zh": "晚餐",
+    "grade": "4A",
+    "theme": "食物饮料",
+    "syn": null,
+    "accept": [
+      "晚餐",
+      "晚饭"
+    ]
+  },
+  {
+    "id": "then",
+    "en": "then",
+    "zh": "然后",
+    "grade": "4A",
+    "theme": "常用副词",
+    "syn": null,
+    "accept": [
+      "然后",
+      "接着",
+      "后来",
+      "那么"
+    ]
+  },
+  {
+    "id": "earth",
+    "en": "earth",
+    "zh": "地球",
+    "grade": "4A",
+    "theme": "自然",
+    "syn": null,
+    "accept": [
+      "地球",
+      "大地",
+      "泥土"
+    ]
+  },
+  {
+    "id": "another",
+    "en": "another",
+    "zh": "另一个",
+    "grade": "4A",
+    "theme": "代词冠词",
+    "syn": null,
+    "accept": [
+      "另一个",
+      "又一个",
+      "再一个"
+    ]
+  },
+  {
+    "id": "night",
+    "en": "night",
+    "zh": "夜晚",
+    "grade": "4A",
+    "theme": "时间",
+    "syn": null,
+    "accept": [
+      "夜晚",
+      "晚上",
+      "夜里",
+      "夜"
+    ]
+  },
+  {
+    "id": "mind",
+    "en": "mind",
+    "zh": "介意",
+    "grade": "4A",
+    "theme": "动作表达",
+    "syn": null,
+    "accept": [
+      "介意",
+      "头脑",
+      "心思",
+      "注意"
+    ]
+  },
+  {
+    "id": "points",
+    "en": "points",
+    "zh": "分数",
+    "grade": "4A",
+    "theme": "常用词",
+    "syn": null,
+    "accept": [
+      "分数",
+      "得分",
+      "要点",
+      "分"
+    ]
   }
 ]
